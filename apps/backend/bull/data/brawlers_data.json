@@ -1235,7 +1235,8 @@
                 "limited": false,
                 "unlock": "",
                 "foundIn": [
-                    "Glowbert Boxes"
+                    "Glowbert Boxes",
+                    "Thunder Frogs Boxes"
                 ],
                 "release": {
                     "month": 1,
@@ -4175,7 +4176,8 @@
                 "limited": false,
                 "unlock": "Available for 2500 Club Coins before October 2023",
                 "foundIn": [
-                    "Glowbert Boxes"
+                    "Glowbert Boxes",
+                    "Thunder Frogs Boxes"
                 ],
                 "release": {
                     "month": 3,
@@ -4472,6 +4474,141 @@
                     "loseAnimation": ""
                 },
                 "rating": 0
+            },
+            {
+                "name": "bulldudemiamivice",
+                "displayName": "Brawl Vice Bull",
+                "cost": 2,
+                "currency": "Keys",
+                "costBling": 5000,
+                "rarity": {
+                    "value": 3,
+                    "name": "Epic",
+                    "icon": "skin_rarity_3.webp"
+                },
+                "requires": "",
+                "features": [
+                    "Brawler model",
+                    "Texture",
+                    "Animations",
+                    "Effects"
+                ],
+                "groups": [
+                    {
+                        "name": "Brawl Vice",
+                        "image": "bg_miami.webp",
+                        "icon": "icon_miami.webp"
+                    },
+                    {
+                        "name": "Brawl Pass",
+                        "image": "bg_default.webp",
+                        "icon": "icon_brawlpass.webp"
+                    }
+                ],
+                "limited": false,
+                "unlock": "",
+                "foundIn": [],
+                "release": {
+                    "month": 11,
+                    "year": 2026
+                },
+                "image": "bulldudemiamivice.webp",
+                "model": {
+                    "geometry": "",
+                    "winAnimation": "",
+                    "loseAnimation": ""
+                },
+                "rating": 0
+            },
+            {
+                "name": "bulldudemiamivicechroma1",
+                "displayName": "Brawl Vibes Bull",
+                "cost": 2,
+                "currency": "Keys",
+                "costBling": 5000,
+                "rarity": {
+                    "value": 3,
+                    "name": "Epic",
+                    "icon": "skin_rarity_3.webp"
+                },
+                "requires": "",
+                "features": [
+                    "Brawler model",
+                    "Texture",
+                    "Animations",
+                    "Effects"
+                ],
+                "groups": [
+                    {
+                        "name": "Brawl Vice",
+                        "image": "bg_miami.webp",
+                        "icon": "icon_miami.webp"
+                    },
+                    {
+                        "name": "Brawl Pass",
+                        "image": "bg_default.webp",
+                        "icon": "icon_brawlpass.webp"
+                    }
+                ],
+                "limited": false,
+                "unlock": "",
+                "foundIn": [],
+                "release": {
+                    "month": 11,
+                    "year": 2026
+                },
+                "image": "bulldudemiamivicechroma1.webp",
+                "model": {
+                    "geometry": "",
+                    "winAnimation": "",
+                    "loseAnimation": ""
+                },
+                "rating": 0
+            },
+            {
+                "name": "bulldudemiamivicechroma2",
+                "displayName": "City Streets Bull",
+                "cost": 2,
+                "currency": "Keys",
+                "costBling": 5000,
+                "rarity": {
+                    "value": 3,
+                    "name": "Epic",
+                    "icon": "skin_rarity_3.webp"
+                },
+                "requires": "",
+                "features": [
+                    "Brawler model",
+                    "Texture",
+                    "Animations",
+                    "Effects"
+                ],
+                "groups": [
+                    {
+                        "name": "Brawl Vice",
+                        "image": "bg_miami.webp",
+                        "icon": "icon_miami.webp"
+                    },
+                    {
+                        "name": "Brawl Pass",
+                        "image": "bg_default.webp",
+                        "icon": "icon_brawlpass.webp"
+                    }
+                ],
+                "limited": false,
+                "unlock": "",
+                "foundIn": [],
+                "release": {
+                    "month": 11,
+                    "year": 2026
+                },
+                "image": "bulldudemiamivicechroma2.webp",
+                "model": {
+                    "geometry": "",
+                    "winAnimation": "",
+                    "loseAnimation": ""
+                },
+                "rating": 0
             }
         ],
         "pins": [
@@ -4676,6 +4813,15 @@
             {
                 "name": "bull_superbowl_02",
                 "image": "bull_superbowl_02.webp",
+                "rarity": {
+                    "value": 3,
+                    "name": "Legendary",
+                    "color": "#fdf11e"
+                }
+            },
+            {
+                "name": "bull_miami",
+                "image": "bull_miami.webp",
                 "rarity": {
                     "value": 3,
                     "name": "Legendary",
@@ -7117,7 +7263,9 @@
                 ],
                 "limited": false,
                 "unlock": "",
-                "foundIn": [],
+                "foundIn": [
+                    "Rey and Ruby Boxes"
+                ],
                 "release": {
                     "month": 10,
                     "year": 2025
@@ -7955,6 +8103,47 @@
                     "loseAnimation": ""
                 },
                 "rating": 0
+            },
+            {
+                "name": "barkeepmiamivice",
+                "displayName": "Black Market Barley",
+                "cost": 199,
+                "currency": "Gems",
+                "costBling": -1,
+                "rarity": {
+                    "value": 4,
+                    "name": "Mythic",
+                    "icon": "skin_rarity_4.webp"
+                },
+                "requires": "",
+                "features": [
+                    "Brawler model",
+                    "Texture",
+                    "Animations",
+                    "Effects",
+                    "Takedown"
+                ],
+                "groups": [
+                    {
+                        "name": "Brawl Vice",
+                        "image": "bg_miami.webp",
+                        "icon": "icon_miami.webp"
+                    }
+                ],
+                "limited": false,
+                "unlock": "",
+                "foundIn": [],
+                "release": {
+                    "month": 11,
+                    "year": 2026
+                },
+                "image": "barkeepmiamivice.webp",
+                "model": {
+                    "geometry": "",
+                    "winAnimation": "",
+                    "loseAnimation": ""
+                },
+                "rating": 0
             }
         ],
         "pins": [
@@ -8114,6 +8303,15 @@
             {
                 "name": "barley_university",
                 "image": "barley_university.webp",
+                "rarity": {
+                    "value": 3,
+                    "name": "Legendary",
+                    "color": "#fdf11e"
+                }
+            },
+            {
+                "name": "barley_miami",
+                "image": "barley_miami.webp",
                 "rarity": {
                     "value": 3,
                     "name": "Legendary",
@@ -8762,6 +8960,141 @@
                     "loseAnimation": ""
                 },
                 "rating": 0
+            },
+            {
+                "name": "deadmariachimiamivice",
+                "displayName": "Crime Pays Poco",
+                "cost": 2,
+                "currency": "Keys",
+                "costBling": -1,
+                "rarity": {
+                    "value": 3,
+                    "name": "Epic",
+                    "icon": "skin_rarity_3.webp"
+                },
+                "requires": "",
+                "features": [
+                    "Brawler model",
+                    "Texture",
+                    "Animations",
+                    "Effects"
+                ],
+                "groups": [
+                    {
+                        "name": "Brawl Vice",
+                        "image": "bg_miami.webp",
+                        "icon": "icon_miami.webp"
+                    },
+                    {
+                        "name": "Brawl Pass",
+                        "image": "bg_default.webp",
+                        "icon": "icon_brawlpass.webp"
+                    }
+                ],
+                "limited": false,
+                "unlock": "",
+                "foundIn": [],
+                "release": {
+                    "month": 11,
+                    "year": 2026
+                },
+                "image": "deadmariachimiamivice.webp",
+                "model": {
+                    "geometry": "",
+                    "winAnimation": "",
+                    "loseAnimation": ""
+                },
+                "rating": 0
+            },
+            {
+                "name": "deadmariachimiamivicechroma1",
+                "displayName": "Player Hating Poco",
+                "cost": 2,
+                "currency": "Keys",
+                "costBling": -1,
+                "rarity": {
+                    "value": 3,
+                    "name": "Epic",
+                    "icon": "skin_rarity_3.webp"
+                },
+                "requires": "",
+                "features": [
+                    "Brawler model",
+                    "Texture",
+                    "Animations",
+                    "Effects"
+                ],
+                "groups": [
+                    {
+                        "name": "Brawl Vice",
+                        "image": "bg_miami.webp",
+                        "icon": "icon_miami.webp"
+                    },
+                    {
+                        "name": "Brawl Pass",
+                        "image": "bg_default.webp",
+                        "icon": "icon_brawlpass.webp"
+                    }
+                ],
+                "limited": false,
+                "unlock": "",
+                "foundIn": [],
+                "release": {
+                    "month": 11,
+                    "year": 2026
+                },
+                "image": "deadmariachimiamivicechroma1.webp",
+                "model": {
+                    "geometry": "",
+                    "winAnimation": "",
+                    "loseAnimation": ""
+                },
+                "rating": 0
+            },
+            {
+                "name": "deadmariachimiamivicechroma2",
+                "displayName": "Game Hating Poco",
+                "cost": 2,
+                "currency": "Keys",
+                "costBling": -1,
+                "rarity": {
+                    "value": 3,
+                    "name": "Epic",
+                    "icon": "skin_rarity_3.webp"
+                },
+                "requires": "",
+                "features": [
+                    "Brawler model",
+                    "Texture",
+                    "Animations",
+                    "Effects"
+                ],
+                "groups": [
+                    {
+                        "name": "Brawl Vice",
+                        "image": "bg_miami.webp",
+                        "icon": "icon_miami.webp"
+                    },
+                    {
+                        "name": "Brawl Pass",
+                        "image": "bg_default.webp",
+                        "icon": "icon_brawlpass.webp"
+                    }
+                ],
+                "limited": false,
+                "unlock": "",
+                "foundIn": [],
+                "release": {
+                    "month": 11,
+                    "year": 2026
+                },
+                "image": "deadmariachimiamivicechroma2.webp",
+                "model": {
+                    "geometry": "",
+                    "winAnimation": "",
+                    "loseAnimation": ""
+                },
+                "rating": 0
             }
         ],
         "pins": [
@@ -9020,6 +9353,15 @@
             {
                 "name": "poco_surferoverchargechromayellow",
                 "image": "poco_surferoverchargechromayellow.webp",
+                "rarity": {
+                    "value": 3,
+                    "name": "Legendary",
+                    "color": "#fdf11e"
+                }
+            },
+            {
+                "name": "poco_miami",
+                "image": "poco_miami.webp",
                 "rarity": {
                     "value": 3,
                     "name": "Legendary",
@@ -9309,7 +9651,8 @@
                 "limited": false,
                 "unlock": "",
                 "foundIn": [
-                    "Glowbert Boxes"
+                    "Glowbert Boxes",
+                    "Thunder Frogs Boxes"
                 ],
                 "release": {
                     "month": 3,
@@ -9399,7 +9742,8 @@
                 "unlock": "",
                 "foundIn": [
                     "Ranked Starr Drops",
-                    "Nova Drops"
+                    "Nova Drops",
+                    "Rey and Ruby Boxes"
                 ],
                 "release": {
                     "month": 12,
@@ -10523,6 +10867,47 @@
                     "loseAnimation": ""
                 },
                 "rating": 0
+            },
+            {
+                "name": "mechanicxmas",
+                "displayName": "Delivery Elf Jessie",
+                "cost": 199,
+                "currency": "Gems",
+                "costBling": -1,
+                "rarity": {
+                    "value": 4,
+                    "name": "Mythic",
+                    "icon": "skin_rarity_4.webp"
+                },
+                "requires": "",
+                "features": [
+                    "Brawler model",
+                    "Texture",
+                    "Animations",
+                    "Effects",
+                    "Takedown"
+                ],
+                "groups": [
+                    {
+                        "name": "Brawlidays",
+                        "image": "bg_brawlidays.webp",
+                        "icon": "icon_brawlidays.webp"
+                    }
+                ],
+                "limited": true,
+                "unlock": "",
+                "foundIn": [],
+                "release": {
+                    "month": 12,
+                    "year": 2026
+                },
+                "image": "mechanicxmas.webp",
+                "model": {
+                    "geometry": "",
+                    "winAnimation": "",
+                    "loseAnimation": ""
+                },
+                "rating": 0
             }
         ],
         "pins": [
@@ -10808,6 +11193,15 @@
             {
                 "name": "jessie_mechachromapink",
                 "image": "jessie_mechachromapink.webp",
+                "rarity": {
+                    "value": 3,
+                    "name": "Legendary",
+                    "color": "#fdf11e"
+                }
+            },
+            {
+                "name": "jessie_brawlidays",
+                "image": "jessie_brawlidays.webp",
                 "rarity": {
                     "value": 3,
                     "name": "Legendary",
@@ -14296,7 +14690,9 @@
                 ],
                 "limited": false,
                 "unlock": "Available for 2500 Club Coins before October 2023",
-                "foundIn": [],
+                "foundIn": [
+                    "Thunder Frogs Boxes"
+                ],
                 "release": {
                     "month": 11,
                     "year": 2021
@@ -14390,7 +14786,8 @@
                 "unlock": "",
                 "foundIn": [
                     "Ranked Starr Drops",
-                    "Starr Nova Boxes"
+                    "Starr Nova Boxes",
+                    "Rey and Ruby Boxes"
                 ],
                 "release": {
                     "month": 1,
@@ -16391,7 +16788,8 @@
                 "unlock": "",
                 "foundIn": [
                     "Presents",
-                    "Nova Drops"
+                    "Nova Drops",
+                    "Rey and Ruby Boxes"
                 ],
                 "release": {
                     "month": 12,
@@ -16478,6 +16876,47 @@
                     "year": 2025
                 },
                 "image": "artillerygalspc.webp",
+                "model": {
+                    "geometry": "",
+                    "winAnimation": "",
+                    "loseAnimation": ""
+                },
+                "rating": 0
+            },
+            {
+                "name": "artillerydudetoon",
+                "displayName": "Steamboat Penny",
+                "cost": 199,
+                "currency": "Gems",
+                "costBling": -1,
+                "rarity": {
+                    "value": 4,
+                    "name": "Mythic",
+                    "icon": "skin_rarity_4.webp"
+                },
+                "requires": "",
+                "features": [
+                    "Brawler model",
+                    "Texture",
+                    "Animations",
+                    "Effects",
+                    "Takedown"
+                ],
+                "groups": [
+                    {
+                        "name": "Cartoon Studios",
+                        "image": "bg_cartoon.webp",
+                        "icon": "icon_cartoon.webp"
+                    }
+                ],
+                "limited": false,
+                "unlock": "",
+                "foundIn": [],
+                "release": {
+                    "month": 11,
+                    "year": 2026
+                },
+                "image": "artillerydudetoon.webp",
                 "model": {
                     "geometry": "",
                     "winAnimation": "",
@@ -16661,6 +17100,15 @@
             {
                 "name": "penny_claship",
                 "image": "penny_claship.webp",
+                "rarity": {
+                    "value": 3,
+                    "name": "Legendary",
+                    "color": "#fdf11e"
+                }
+            },
+            {
+                "name": "penny_cartoon",
+                "image": "penny_cartoon.webp",
                 "rarity": {
                     "value": 3,
                     "name": "Legendary",
@@ -17232,7 +17680,8 @@
                 "limited": false,
                 "unlock": "",
                 "foundIn": [
-                    "Vince Boxes"
+                    "Vince Boxes",
+                    "Rey and Ruby Boxes"
                 ],
                 "release": {
                     "month": 10,
@@ -20462,6 +20911,88 @@
                     "loseAnimation": ""
                 },
                 "rating": 0
+            },
+            {
+                "name": "mummymiamivice",
+                "displayName": "City Days Emz",
+                "cost": 199,
+                "currency": "Gems",
+                "costBling": -1,
+                "rarity": {
+                    "value": 4,
+                    "name": "Mythic",
+                    "icon": "skin_rarity_4.webp"
+                },
+                "requires": "",
+                "features": [
+                    "Brawler model",
+                    "Texture",
+                    "Animations",
+                    "Effects",
+                    "Takedown"
+                ],
+                "groups": [
+                    {
+                        "name": "Brawl Vice",
+                        "image": "bg_miami.webp",
+                        "icon": "icon_miami.webp"
+                    }
+                ],
+                "limited": false,
+                "unlock": "",
+                "foundIn": [],
+                "release": {
+                    "month": 11,
+                    "year": 2026
+                },
+                "image": "mummymiamivice.webp",
+                "model": {
+                    "geometry": "",
+                    "winAnimation": "",
+                    "loseAnimation": ""
+                },
+                "rating": 0
+            },
+            {
+                "name": "mummymiamivicechroma1",
+                "displayName": "City Nights Emz",
+                "cost": 199,
+                "currency": "Gems",
+                "costBling": -1,
+                "rarity": {
+                    "value": 4,
+                    "name": "Mythic",
+                    "icon": "skin_rarity_4.webp"
+                },
+                "requires": "",
+                "features": [
+                    "Brawler model",
+                    "Texture",
+                    "Animations",
+                    "Effects",
+                    "Takedown"
+                ],
+                "groups": [
+                    {
+                        "name": "Brawl Vice",
+                        "image": "bg_miami.webp",
+                        "icon": "icon_miami.webp"
+                    }
+                ],
+                "limited": false,
+                "unlock": "",
+                "foundIn": [],
+                "release": {
+                    "month": 11,
+                    "year": 2026
+                },
+                "image": "mummymiamivicechroma1.webp",
+                "model": {
+                    "geometry": "",
+                    "winAnimation": "",
+                    "loseAnimation": ""
+                },
+                "rating": 0
             }
         ],
         "pins": [
@@ -20648,6 +21179,24 @@
             {
                 "name": "emz_surferchroma2",
                 "image": "emz_surferchroma2.webp",
+                "rarity": {
+                    "value": 3,
+                    "name": "Legendary",
+                    "color": "#fdf11e"
+                }
+            },
+            {
+                "name": "emz_miami",
+                "image": "emz_miami.webp",
+                "rarity": {
+                    "value": 3,
+                    "name": "Legendary",
+                    "color": "#fdf11e"
+                }
+            },
+            {
+                "name": "emz_miami_02",
+                "image": "emz_miami_02.webp",
                 "rarity": {
                     "value": 3,
                     "name": "Legendary",
@@ -22845,6 +23394,47 @@
                     "loseAnimation": ""
                 },
                 "rating": 0
+            },
+            {
+                "name": "minigundudexmas",
+                "displayName": "Brawlidays Pam",
+                "cost": 199,
+                "currency": "Gems",
+                "costBling": -1,
+                "rarity": {
+                    "value": 4,
+                    "name": "Mythic",
+                    "icon": "skin_rarity_4.webp"
+                },
+                "requires": "",
+                "features": [
+                    "Brawler model",
+                    "Texture",
+                    "Animations",
+                    "Effects",
+                    "Takedown"
+                ],
+                "groups": [
+                    {
+                        "name": "Brawlidays",
+                        "image": "bg_brawlidays.webp",
+                        "icon": "icon_brawlidays.webp"
+                    }
+                ],
+                "limited": true,
+                "unlock": "",
+                "foundIn": [],
+                "release": {
+                    "month": 12,
+                    "year": 2026
+                },
+                "image": "minigundudexmas.webp",
+                "model": {
+                    "geometry": "",
+                    "winAnimation": "",
+                    "loseAnimation": ""
+                },
+                "rating": 0
             }
         ],
         "pins": [
@@ -23058,6 +23648,15 @@
             {
                 "name": "pam_summer",
                 "image": "pam_summer.webp",
+                "rarity": {
+                    "value": 3,
+                    "name": "Legendary",
+                    "color": "#fdf11e"
+                }
+            },
+            {
+                "name": "pam_brawlidays",
+                "image": "pam_brawlidays.webp",
                 "rarity": {
                     "value": 3,
                     "name": "Legendary",
@@ -24817,6 +25416,210 @@
                     "loseAnimation": ""
                 },
                 "rating": 0
+            },
+            {
+                "name": "baseballrankedprogrsesionskinlevel1",
+                "displayName": "Schoolgirl Bibi",
+                "cost": 0,
+                "currency": "",
+                "costBling": -1,
+                "rarity": {
+                    "value": 0,
+                    "name": "",
+                    "icon": ""
+                },
+                "requires": "",
+                "features": [
+                    "Brawler model",
+                    "Texture"
+                ],
+                "groups": [
+                    {
+                        "name": "Pro Pass",
+                        "image": "bg_ranked.webp",
+                        "icon": "icon_propass.webp"
+                    }
+                ],
+                "limited": true,
+                "unlock": "Reward from free track of World Finals 2026 Pro Pass",
+                "foundIn": [],
+                "release": {
+                    "month": 11,
+                    "year": 2026
+                },
+                "image": "baseballrankedprogrsesionskinlevel1.webp",
+                "model": {
+                    "geometry": "",
+                    "winAnimation": "",
+                    "loseAnimation": ""
+                },
+                "rating": 0
+            },
+            {
+                "name": "baseballrankedprogrsesionskinlevel4",
+                "displayName": "Starr Patrol Bibi",
+                "cost": 0,
+                "currency": "",
+                "costBling": -1,
+                "rarity": {
+                    "value": 0,
+                    "name": "",
+                    "icon": ""
+                },
+                "requires": "",
+                "features": [
+                    "Brawler model",
+                    "Texture",
+                    "Animations",
+                    "Effects"
+                ],
+                "groups": [
+                    {
+                        "name": "Pro Pass",
+                        "image": "bg_ranked.webp",
+                        "icon": "icon_propass.webp"
+                    }
+                ],
+                "limited": true,
+                "unlock": "Reward from free track of World Finals 2026 Pro Pass",
+                "foundIn": [],
+                "release": {
+                    "month": 11,
+                    "year": 2026
+                },
+                "image": "baseballrankedprogrsesionskinlevel4.webp",
+                "model": {
+                    "geometry": "",
+                    "winAnimation": "",
+                    "loseAnimation": ""
+                },
+                "rating": 0
+            },
+            {
+                "name": "baseballrankedprogrsesionskinlevel9",
+                "displayName": "Nova Bibi",
+                "cost": 0,
+                "currency": "",
+                "costBling": -1,
+                "rarity": {
+                    "value": 0,
+                    "name": "",
+                    "icon": ""
+                },
+                "requires": "",
+                "features": [
+                    "Brawler model",
+                    "Texture",
+                    "Animations",
+                    "Effects",
+                    "Voice",
+                    "Takedown"
+                ],
+                "groups": [
+                    {
+                        "name": "Pro Pass",
+                        "image": "bg_ranked.webp",
+                        "icon": "icon_propass.webp"
+                    }
+                ],
+                "limited": true,
+                "unlock": "Reward from paid track of World Finals 2026 Pro Pass",
+                "foundIn": [],
+                "release": {
+                    "month": 11,
+                    "year": 2026
+                },
+                "image": "baseballrankedprogrsesionskinlevel9.webp",
+                "model": {
+                    "geometry": "",
+                    "winAnimation": "",
+                    "loseAnimation": ""
+                },
+                "rating": 0
+            },
+            {
+                "name": "baseballrankedprogrsesionskinlevel10",
+                "displayName": "Black Hole Bibi",
+                "cost": 0,
+                "currency": "",
+                "costBling": -1,
+                "rarity": {
+                    "value": 0,
+                    "name": "",
+                    "icon": ""
+                },
+                "requires": "",
+                "features": [
+                    "Brawler model",
+                    "Texture",
+                    "Animations",
+                    "Effects",
+                    "Voice",
+                    "Takedown"
+                ],
+                "groups": [
+                    {
+                        "name": "Pro Pass",
+                        "image": "bg_ranked.webp",
+                        "icon": "icon_propass.webp"
+                    }
+                ],
+                "limited": true,
+                "unlock": "Reward from paid track of World Finals 2026 Pro Pass",
+                "foundIn": [],
+                "release": {
+                    "month": 11,
+                    "year": 2026
+                },
+                "image": "baseballrankedprogrsesionskinlevel10.webp",
+                "model": {
+                    "geometry": "",
+                    "winAnimation": "",
+                    "loseAnimation": ""
+                },
+                "rating": 0
+            },
+            {
+                "name": "baseballrankedprogrsesionskinlevel11",
+                "displayName": "Luminous Bibi",
+                "cost": 0,
+                "currency": "",
+                "costBling": -1,
+                "rarity": {
+                    "value": 0,
+                    "name": "",
+                    "icon": ""
+                },
+                "requires": "",
+                "features": [
+                    "Brawler model",
+                    "Texture",
+                    "Animations",
+                    "Effects",
+                    "Voice",
+                    "Takedown"
+                ],
+                "groups": [
+                    {
+                        "name": "Pro Pass",
+                        "image": "bg_ranked.webp",
+                        "icon": "icon_propass.webp"
+                    }
+                ],
+                "limited": true,
+                "unlock": "Reward from paid track of World Finals 2026 Pro Pass",
+                "foundIn": [],
+                "release": {
+                    "month": 11,
+                    "year": 2026
+                },
+                "image": "baseballrankedprogrsesionskinlevel11.webp",
+                "model": {
+                    "geometry": "",
+                    "winAnimation": "",
+                    "loseAnimation": ""
+                },
+                "rating": 0
             }
         ],
         "pins": [
@@ -25093,6 +25896,105 @@
             {
                 "name": "bibi_darksands",
                 "image": "bibi_darksands.webp",
+                "rarity": {
+                    "value": 3,
+                    "name": "Legendary",
+                    "color": "#fdf11e"
+                }
+            },
+            {
+                "name": "bibi_ranked_default",
+                "image": "bibi_ranked_default.webp",
+                "rarity": {
+                    "value": 3,
+                    "name": "Legendary",
+                    "color": "#fdf11e"
+                }
+            },
+            {
+                "name": "bibi_ranked_happy",
+                "image": "bibi_ranked_happy.webp",
+                "rarity": {
+                    "value": 3,
+                    "name": "Legendary",
+                    "color": "#fdf11e"
+                }
+            },
+            {
+                "name": "bibi_ranked_sad",
+                "image": "bibi_ranked_sad.webp",
+                "rarity": {
+                    "value": 3,
+                    "name": "Legendary",
+                    "color": "#fdf11e"
+                }
+            },
+            {
+                "name": "bibi_ranked_angry",
+                "image": "bibi_ranked_angry.webp",
+                "rarity": {
+                    "value": 3,
+                    "name": "Legendary",
+                    "color": "#fdf11e"
+                }
+            },
+            {
+                "name": "bibi_ranked_gg",
+                "image": "bibi_ranked_gg.webp",
+                "rarity": {
+                    "value": 3,
+                    "name": "Legendary",
+                    "color": "#fdf11e"
+                }
+            },
+            {
+                "name": "bibi_ranked_clap",
+                "image": "bibi_ranked_clap.webp",
+                "rarity": {
+                    "value": 3,
+                    "name": "Legendary",
+                    "color": "#fdf11e"
+                }
+            },
+            {
+                "name": "bibi_ranked_thanks",
+                "image": "bibi_ranked_thanks.webp",
+                "rarity": {
+                    "value": 3,
+                    "name": "Legendary",
+                    "color": "#fdf11e"
+                }
+            },
+            {
+                "name": "bibi_ranked_sweat",
+                "image": "bibi_ranked_sweat.webp",
+                "rarity": {
+                    "value": 3,
+                    "name": "Legendary",
+                    "color": "#fdf11e"
+                }
+            },
+            {
+                "name": "bibi_ranked_special",
+                "image": "bibi_ranked_special.webp",
+                "rarity": {
+                    "value": 3,
+                    "name": "Legendary",
+                    "color": "#fdf11e"
+                }
+            },
+            {
+                "name": "bibi_rankedlevel10",
+                "image": "bibi_rankedlevel10.webp",
+                "rarity": {
+                    "value": 3,
+                    "name": "Legendary",
+                    "color": "#fdf11e"
+                }
+            },
+            {
+                "name": "bibi_rankedlevel11",
+                "image": "bibi_rankedlevel11.webp",
                 "rarity": {
                     "value": 3,
                     "name": "Legendary",
@@ -31587,7 +32489,8 @@
                 "unlock": "",
                 "foundIn": [
                     "Krusty Krab",
-                    "Smoothie Drops"
+                    "Smoothie Drops",
+                    "Thunder Frogs Boxes"
                 ],
                 "release": {
                     "month": 7,
@@ -32344,7 +33247,8 @@
                 "limited": false,
                 "unlock": "",
                 "foundIn": [
-                    "Nova Drops"
+                    "Nova Drops",
+                    "Rey and Ruby Boxes"
                 ],
                 "release": {
                     "month": 12,
@@ -33231,7 +34135,8 @@
                 "unlock": "",
                 "foundIn": [
                     "Presents",
-                    "Nova Drops"
+                    "Nova Drops",
+                    "Rey and Ruby Boxes"
                 ],
                 "release": {
                     "month": 12,
@@ -35743,7 +36648,8 @@
                 "limited": false,
                 "unlock": "",
                 "foundIn": [
-                    "Bolt Boxes"
+                    "Bolt Boxes",
+                    "Thunder Frogs Boxes"
                 ],
                 "release": {
                     "month": 9,
@@ -39696,6 +40602,47 @@
                     "loseAnimation": ""
                 },
                 "rating": 0
+            },
+            {
+                "name": "rockxmas",
+                "displayName": "Snowball Bolt",
+                "cost": 199,
+                "currency": "Gems",
+                "costBling": -1,
+                "rarity": {
+                    "value": 4,
+                    "name": "Mythic",
+                    "icon": "skin_rarity_4.webp"
+                },
+                "requires": "",
+                "features": [
+                    "Brawler model",
+                    "Texture",
+                    "Animations",
+                    "Effects",
+                    "Takedown"
+                ],
+                "groups": [
+                    {
+                        "name": "Brawlidays",
+                        "image": "bg_brawlidays.webp",
+                        "icon": "icon_brawlidays.webp"
+                    }
+                ],
+                "limited": true,
+                "unlock": "",
+                "foundIn": [],
+                "release": {
+                    "month": 12,
+                    "year": 2026
+                },
+                "image": "rockxmas.webp",
+                "model": {
+                    "geometry": "",
+                    "winAnimation": "",
+                    "loseAnimation": ""
+                },
+                "rating": 0
             }
         ],
         "pins": [
@@ -39801,6 +40748,15 @@
             {
                 "name": "bolt_overcharge",
                 "image": "bolt_overcharge.webp",
+                "rarity": {
+                    "value": 3,
+                    "name": "Legendary",
+                    "color": "#fdf11e"
+                }
+            },
+            {
+                "name": "bolt_brawlidays",
+                "image": "bolt_brawlidays.webp",
                 "rarity": {
                     "value": 3,
                     "name": "Legendary",
@@ -40819,6 +41775,49 @@
                     "loseAnimation": ""
                 },
                 "rating": 0
+            },
+            {
+                "name": "undertakertoon",
+                "displayName": "Toon Mortis",
+                "cost": 299,
+                "currency": "Gems",
+                "costBling": -1,
+                "rarity": {
+                    "value": 5,
+                    "name": "Legendary",
+                    "icon": "skin_rarity_5.webp"
+                },
+                "requires": "",
+                "features": [
+                    "Brawler model",
+                    "Texture",
+                    "Animations",
+                    "Effects",
+                    "Takedown",
+                    "Voice",
+                    "Respawn effect"
+                ],
+                "groups": [
+                    {
+                        "name": "Cartoon Studios",
+                        "image": "bg_cartoon.webp",
+                        "icon": "icon_cartoon.webp"
+                    }
+                ],
+                "limited": false,
+                "unlock": "",
+                "foundIn": [],
+                "release": {
+                    "month": 11,
+                    "year": 2026
+                },
+                "image": "undertakertoon.webp",
+                "model": {
+                    "geometry": "",
+                    "winAnimation": "",
+                    "loseAnimation": ""
+                },
+                "rating": 0
             }
         ],
         "pins": [
@@ -41212,6 +42211,15 @@
             {
                 "name": "mortis_greekgodchroma2",
                 "image": "mortis_greekgodchroma2.webp",
+                "rarity": {
+                    "value": 3,
+                    "name": "Legendary",
+                    "color": "#fdf11e"
+                }
+            },
+            {
+                "name": "mortis_cartoon",
+                "image": "mortis_cartoon.webp",
                 "rarity": {
                     "value": 3,
                     "name": "Legendary",
@@ -42951,9 +43959,9 @@
                 "currency": "Gems",
                 "costBling": -1,
                 "rarity": {
-                    "value": 3,
-                    "name": "Epic",
-                    "icon": "skin_rarity_3.webp"
+                    "value": 4,
+                    "name": "Mythic",
+                    "icon": "skin_rarity_4.webp"
                 },
                 "requires": "",
                 "features": [
@@ -42978,6 +43986,46 @@
                     "year": 2026
                 },
                 "image": "speedymisc.webp",
+                "model": {
+                    "geometry": "",
+                    "winAnimation": "",
+                    "loseAnimation": ""
+                },
+                "rating": 0
+            },
+            {
+                "name": "speedyesportschroma",
+                "displayName": "Crazy Raccoon Max",
+                "cost": 149,
+                "currency": "Gems",
+                "costBling": -1,
+                "rarity": {
+                    "value": 3,
+                    "name": "Epic",
+                    "icon": "skin_rarity_3.webp"
+                },
+                "requires": "",
+                "features": [
+                    "Brawler model",
+                    "Texture",
+                    "Animations",
+                    "Effects"
+                ],
+                "groups": [
+                    {
+                        "name": "BSC 2025",
+                        "image": "bg_wf.webp",
+                        "icon": "icon_wf.webp"
+                    }
+                ],
+                "limited": true,
+                "unlock": "",
+                "foundIn": [],
+                "release": {
+                    "month": 11,
+                    "year": 2026
+                },
+                "image": "speedyesportschroma.webp",
                 "model": {
                     "geometry": "",
                     "winAnimation": "",
@@ -43143,6 +44191,15 @@
             {
                 "name": "max_worldfinals",
                 "image": "max_worldfinals.webp",
+                "rarity": {
+                    "value": 3,
+                    "name": "Legendary",
+                    "color": "#fdf11e"
+                }
+            },
+            {
+                "name": "max_worldfinals_02",
+                "image": "max_worldfinals_02.webp",
                 "rarity": {
                     "value": 3,
                     "name": "Legendary",
@@ -43473,7 +44530,9 @@
                 ],
                 "limited": false,
                 "unlock": "",
-                "foundIn": [],
+                "foundIn": [
+                    "Thunder Frogs Boxes"
+                ],
                 "release": {
                     "month": 7,
                     "year": 2024
@@ -44185,7 +45244,8 @@
                 "limited": false,
                 "unlock": "",
                 "foundIn": [
-                    "Smoothie Drops"
+                    "Smoothie Drops",
+                    "Thunder Frogs Boxes"
                 ],
                 "release": {
                     "month": 8,
@@ -45587,6 +46647,141 @@
                     "loseAnimation": ""
                 },
                 "rating": 0
+            },
+            {
+                "name": "stickybombxmas",
+                "displayName": "Santa Squeak",
+                "cost": 2,
+                "currency": "Keys",
+                "costBling": 5000,
+                "rarity": {
+                    "value": 3,
+                    "name": "Epic",
+                    "icon": "skin_rarity_3.webp"
+                },
+                "requires": "",
+                "features": [
+                    "Brawler model",
+                    "Texture",
+                    "Animations",
+                    "Effects"
+                ],
+                "groups": [
+                    {
+                        "name": "Brawlidays",
+                        "image": "bg_brawlidays.webp",
+                        "icon": "icon_brawlidays.webp"
+                    },
+                    {
+                        "name": "Brawl Pass",
+                        "image": "bg_default.webp",
+                        "icon": "icon_brawlpass.webp"
+                    }
+                ],
+                "limited": false,
+                "unlock": "",
+                "foundIn": [],
+                "release": {
+                    "month": 12,
+                    "year": 2026
+                },
+                "image": "stickybombxmas.webp",
+                "model": {
+                    "geometry": "",
+                    "winAnimation": "",
+                    "loseAnimation": ""
+                },
+                "rating": 0
+            },
+            {
+                "name": "stickybombxmaschroma1",
+                "displayName": "Frosty Squeak",
+                "cost": 2,
+                "currency": "Keys",
+                "costBling": 5000,
+                "rarity": {
+                    "value": 3,
+                    "name": "Epic",
+                    "icon": "skin_rarity_3.webp"
+                },
+                "requires": "",
+                "features": [
+                    "Brawler model",
+                    "Texture",
+                    "Animations",
+                    "Effects"
+                ],
+                "groups": [
+                    {
+                        "name": "Brawlidays",
+                        "image": "bg_brawlidays.webp",
+                        "icon": "icon_brawlidays.webp"
+                    },
+                    {
+                        "name": "Brawl Pass",
+                        "image": "bg_default.webp",
+                        "icon": "icon_brawlpass.webp"
+                    }
+                ],
+                "limited": false,
+                "unlock": "",
+                "foundIn": [],
+                "release": {
+                    "month": 12,
+                    "year": 2026
+                },
+                "image": "stickybombxmaschroma1.webp",
+                "model": {
+                    "geometry": "",
+                    "winAnimation": "",
+                    "loseAnimation": ""
+                },
+                "rating": 0
+            },
+            {
+                "name": "stickybombxmaschroma2",
+                "displayName": "Elf Squeak",
+                "cost": 2,
+                "currency": "Keys",
+                "costBling": 5000,
+                "rarity": {
+                    "value": 3,
+                    "name": "Epic",
+                    "icon": "skin_rarity_3.webp"
+                },
+                "requires": "",
+                "features": [
+                    "Brawler model",
+                    "Texture",
+                    "Animations",
+                    "Effects"
+                ],
+                "groups": [
+                    {
+                        "name": "Brawlidays",
+                        "image": "bg_brawlidays.webp",
+                        "icon": "icon_brawlidays.webp"
+                    },
+                    {
+                        "name": "Brawl Pass",
+                        "image": "bg_default.webp",
+                        "icon": "icon_brawlpass.webp"
+                    }
+                ],
+                "limited": false,
+                "unlock": "",
+                "foundIn": [],
+                "release": {
+                    "month": 12,
+                    "year": 2026
+                },
+                "image": "stickybombxmaschroma2.webp",
+                "model": {
+                    "geometry": "",
+                    "winAnimation": "",
+                    "loseAnimation": ""
+                },
+                "rating": 0
             }
         ],
         "pins": [
@@ -45746,6 +46941,15 @@
             {
                 "name": "squeak_brawlentines",
                 "image": "squeak_brawlentines.webp",
+                "rarity": {
+                    "value": 3,
+                    "name": "Legendary",
+                    "color": "#fdf11e"
+                }
+            },
+            {
+                "name": "squeak_brawlidays",
+                "image": "squeak_brawlidays.webp",
                 "rarity": {
                     "value": 3,
                     "name": "Legendary",
@@ -47297,7 +48501,8 @@
                     "Presents",
                     "Pumpkin Boxes",
                     "Pierce Boxes",
-                    "Coffin Boxes"
+                    "Coffin Boxes",
+                    "Rey and Ruby Boxes"
                 ],
                 "release": {
                     "month": 1,
@@ -47786,6 +48991,47 @@
                     "loseAnimation": ""
                 },
                 "rating": 0
+            },
+            {
+                "name": "ropedudemiamivice",
+                "displayName": "Undercover Buzz",
+                "cost": 199,
+                "currency": "Gems",
+                "costBling": -1,
+                "rarity": {
+                    "value": 4,
+                    "name": "Mythic",
+                    "icon": "skin_rarity_4.webp"
+                },
+                "requires": "",
+                "features": [
+                    "Brawler model",
+                    "Texture",
+                    "Animations",
+                    "Effects",
+                    "Takedown"
+                ],
+                "groups": [
+                    {
+                        "name": "Brawl Vice",
+                        "image": "bg_miami.webp",
+                        "icon": "icon_miami.webp"
+                    }
+                ],
+                "limited": false,
+                "unlock": "",
+                "foundIn": [],
+                "release": {
+                    "month": 11,
+                    "year": 2026
+                },
+                "image": "ropedudemiamivice.webp",
+                "model": {
+                    "geometry": "",
+                    "winAnimation": "",
+                    "loseAnimation": ""
+                },
+                "rating": 0
             }
         ],
         "pins": [
@@ -48143,6 +49389,15 @@
             {
                 "name": "buzz_claship",
                 "image": "buzz_claship.webp",
+                "rarity": {
+                    "value": 3,
+                    "name": "Legendary",
+                    "color": "#fdf11e"
+                }
+            },
+            {
+                "name": "buzz_miami",
+                "image": "buzz_miami.webp",
                 "rarity": {
                     "value": 3,
                     "name": "Legendary",
@@ -56501,6 +57756,46 @@
                     "loseAnimation": ""
                 },
                 "rating": 0
+            },
+            {
+                "name": "crabmake",
+                "displayName": "World Finals Clancy",
+                "cost": 149,
+                "currency": "Gems",
+                "costBling": -1,
+                "rarity": {
+                    "value": 3,
+                    "name": "Epic",
+                    "icon": "skin_rarity_3.webp"
+                },
+                "requires": "",
+                "features": [
+                    "Brawler model",
+                    "Texture",
+                    "Animations",
+                    "Effects"
+                ],
+                "groups": [
+                    {
+                        "name": "BSC 2025",
+                        "image": "bg_wf.webp",
+                        "icon": "icon_wf.webp"
+                    }
+                ],
+                "limited": true,
+                "unlock": "Reward for collecting 1200 points from watching the 2026 World Finals",
+                "foundIn": [],
+                "release": {
+                    "month": 11,
+                    "year": 2026
+                },
+                "image": "crabmake.webp",
+                "model": {
+                    "geometry": "",
+                    "winAnimation": "",
+                    "loseAnimation": ""
+                },
+                "rating": 0
             }
         ],
         "pins": [
@@ -56606,6 +57901,15 @@
             {
                 "name": "clancy_kaiju",
                 "image": "clancy_kaiju.webp",
+                "rarity": {
+                    "value": 3,
+                    "name": "Legendary",
+                    "color": "#fdf11e"
+                }
+            },
+            {
+                "name": "clancy_worldfinals",
+                "image": "clancy_worldfinals.webp",
                 "rarity": {
                     "value": 3,
                     "name": "Legendary",
@@ -58565,7 +59869,7 @@
                 "displayName": "Eleven Lumi",
                 "cost": 149,
                 "currency": "Gems",
-                "costBling": 5000,
+                "costBling": -1,
                 "rarity": {
                     "value": 3,
                     "name": "Epic",
@@ -58590,7 +59894,7 @@
                         "icon": "icon_brawlpass.webp"
                     }
                 ],
-                "limited": true,
+                "limited": false,
                 "unlock": "Reward from Brawl Pass Season 44 tier 50",
                 "foundIn": [],
                 "release": {
@@ -58610,7 +59914,7 @@
                 "displayName": "Retro Eleven Lumi",
                 "cost": 149,
                 "currency": "Gems",
-                "costBling": 5000,
+                "costBling": -1,
                 "rarity": {
                     "value": 3,
                     "name": "Epic",
@@ -58635,7 +59939,7 @@
                         "icon": "icon_brawlpass.webp"
                     }
                 ],
-                "limited": true,
+                "limited": false,
                 "unlock": "Reward from Brawl Pass Plus Season 44 tier 46",
                 "foundIn": [],
                 "release": {
@@ -58655,7 +59959,7 @@
                 "displayName": "Thrilled Eleven Lumi",
                 "cost": 149,
                 "currency": "Gems",
-                "costBling": 5000,
+                "costBling": -1,
                 "rarity": {
                     "value": 3,
                     "name": "Epic",
@@ -58680,7 +59984,7 @@
                         "icon": "icon_brawlpass.webp"
                     }
                 ],
-                "limited": true,
+                "limited": false,
                 "unlock": "Reward from Brawl Pass Plus Season 44 tier 48",
                 "foundIn": [],
                 "release": {
@@ -61896,6 +63200,49 @@
                     "loseAnimation": ""
                 },
                 "rating": 0
+            },
+            {
+                "name": "magicalgirlxmas",
+                "displayName": "Gingerbread Starr Nova",
+                "cost": 299,
+                "currency": "Gems",
+                "costBling": -1,
+                "rarity": {
+                    "value": 5,
+                    "name": "Legendary",
+                    "icon": "skin_rarity_5.webp"
+                },
+                "requires": "",
+                "features": [
+                    "Brawler model",
+                    "Texture",
+                    "Animations",
+                    "Effects",
+                    "Takedown",
+                    "Voice",
+                    "Respawn effect"
+                ],
+                "groups": [
+                    {
+                        "name": "Brawlidays",
+                        "image": "bg_brawlidays.webp",
+                        "icon": "icon_brawlidays.webp"
+                    }
+                ],
+                "limited": true,
+                "unlock": "",
+                "foundIn": [],
+                "release": {
+                    "month": 12,
+                    "year": 2026
+                },
+                "image": "magicalgirlxmas.webp",
+                "model": {
+                    "geometry": "",
+                    "winAnimation": "",
+                    "loseAnimation": ""
+                },
+                "rating": 0
             }
         ],
         "pins": [
@@ -62001,6 +63348,15 @@
             {
                 "name": "starrnova_overcharge",
                 "image": "starrnova_overcharge.webp",
+                "rarity": {
+                    "value": 3,
+                    "name": "Legendary",
+                    "color": "#fdf11e"
+                }
+            },
+            {
+                "name": "starrnova_brawlidays",
+                "image": "starrnova_brawlidays.webp",
                 "rarity": {
                     "value": 3,
                     "name": "Legendary",
@@ -62296,6 +63652,82 @@
                     "loseAnimation": ""
                 },
                 "rating": 0
+            },
+            {
+                "name": "attractortruegold",
+                "displayName": "True Gold Cosmo",
+                "cost": 25000,
+                "currency": "Coins",
+                "costBling": -1,
+                "rarity": {
+                    "value": 8,
+                    "name": "Collectors",
+                    "icon": ""
+                },
+                "requires": "True Silver Cosmo",
+                "features": [
+                    "Brawler model",
+                    "Texture"
+                ],
+                "groups": [
+                    {
+                        "name": "True Gold",
+                        "image": "bg_gold.webp",
+                        "icon": "icon_gold.webp"
+                    }
+                ],
+                "limited": false,
+                "unlock": "",
+                "foundIn": [],
+                "release": {
+                    "month": 11,
+                    "year": 2026
+                },
+                "image": "attractortruegold.webp",
+                "model": {
+                    "geometry": "",
+                    "winAnimation": "",
+                    "loseAnimation": ""
+                },
+                "rating": 0
+            },
+            {
+                "name": "attractortruesilver",
+                "displayName": "True Silver Cosmo",
+                "cost": 10000,
+                "currency": "Coins",
+                "costBling": -1,
+                "rarity": {
+                    "value": 8,
+                    "name": "Collectors",
+                    "icon": ""
+                },
+                "requires": "",
+                "features": [
+                    "Brawler model",
+                    "Texture"
+                ],
+                "groups": [
+                    {
+                        "name": "True Silver",
+                        "image": "bg_silver.webp",
+                        "icon": "icon_silver.webp"
+                    }
+                ],
+                "limited": false,
+                "unlock": "",
+                "foundIn": [],
+                "release": {
+                    "month": 11,
+                    "year": 2026
+                },
+                "image": "attractortruesilver.webp",
+                "model": {
+                    "geometry": "",
+                    "winAnimation": "",
+                    "loseAnimation": ""
+                },
+                "rating": 0
             }
         ],
         "pins": [
@@ -62397,6 +63829,15 @@
                     "name": "Legendary",
                     "color": "#fdf11e"
                 }
+            },
+            {
+                "name": "cosmo_overcharge",
+                "image": "cosmo_overcharge.webp",
+                "rarity": {
+                    "value": 3,
+                    "name": "Legendary",
+                    "color": "#fdf11e"
+                }
             }
         ]
     },
@@ -62443,6 +63884,82 @@
                     "year": 2026
                 },
                 "image": "stackerdefault.webp",
+                "model": {
+                    "geometry": "",
+                    "winAnimation": "",
+                    "loseAnimation": ""
+                },
+                "rating": 0
+            },
+            {
+                "name": "stackertruegold",
+                "displayName": "True Gold Vince",
+                "cost": 25000,
+                "currency": "Coins",
+                "costBling": -1,
+                "rarity": {
+                    "value": 8,
+                    "name": "Collectors",
+                    "icon": ""
+                },
+                "requires": "True Silver Vince",
+                "features": [
+                    "Brawler model",
+                    "Texture"
+                ],
+                "groups": [
+                    {
+                        "name": "True Gold",
+                        "image": "bg_gold.webp",
+                        "icon": "icon_gold.webp"
+                    }
+                ],
+                "limited": false,
+                "unlock": "",
+                "foundIn": [],
+                "release": {
+                    "month": 11,
+                    "year": 2026
+                },
+                "image": "stackertruegold.webp",
+                "model": {
+                    "geometry": "",
+                    "winAnimation": "",
+                    "loseAnimation": ""
+                },
+                "rating": 0
+            },
+            {
+                "name": "stackertruesilver",
+                "displayName": "True Silver Vince",
+                "cost": 10000,
+                "currency": "Coins",
+                "costBling": -1,
+                "rarity": {
+                    "value": 8,
+                    "name": "Collectors",
+                    "icon": ""
+                },
+                "requires": "",
+                "features": [
+                    "Brawler model",
+                    "Texture"
+                ],
+                "groups": [
+                    {
+                        "name": "True Silver",
+                        "image": "bg_silver.webp",
+                        "icon": "icon_silver.webp"
+                    }
+                ],
+                "limited": false,
+                "unlock": "",
+                "foundIn": [],
+                "release": {
+                    "month": 11,
+                    "year": 2026
+                },
+                "image": "stackertruesilver.webp",
                 "model": {
                     "geometry": "",
                     "winAnimation": "",
@@ -62545,6 +64062,321 @@
             {
                 "name": "vince_box",
                 "image": "vince_box.webp",
+                "rarity": {
+                    "value": 3,
+                    "name": "Legendary",
+                    "color": "#fdf11e"
+                }
+            },
+            {
+                "name": "vince_overcharge",
+                "image": "vince_overcharge.webp",
+                "rarity": {
+                    "value": 3,
+                    "name": "Legendary",
+                    "color": "#fdf11e"
+                }
+            }
+        ]
+    },
+    {
+        "name": "rey",
+        "displayName": "Rey",
+        "rarity": {
+            "value": 4,
+            "name": "Mythic",
+            "color": "#fe0521"
+        },
+        "image": "portrait_rey.webp",
+        "defaultSkin": "trackerdefault",
+        "title": "Checkmate",
+        "masteryIcon": "mastery_icon_rey.webp",
+        "description": "Rey dominates brawls with his queen, Ruby, at his side. He makes every shot count and never misses an opportunity to exploit a gap in his opponent's defenses (or to impress his wife).",
+        "prestigeTitle": "Grandmaster",
+        "skins": [
+            {
+                "name": "trackerdefault",
+                "displayName": "Rey",
+                "cost": 0,
+                "currency": "",
+                "costBling": -1,
+                "rarity": {
+                    "value": 0,
+                    "name": "",
+                    "icon": ""
+                },
+                "requires": "",
+                "features": [],
+                "groups": [
+                    {
+                        "name": "",
+                        "image": "bg_default.webp",
+                        "icon": "icon_default.webp"
+                    }
+                ],
+                "limited": false,
+                "unlock": "",
+                "foundIn": [],
+                "release": {
+                    "month": 12,
+                    "year": 2026
+                },
+                "image": "trackerdefault.webp",
+                "model": {
+                    "geometry": "",
+                    "winAnimation": "",
+                    "loseAnimation": ""
+                },
+                "rating": 0
+            }
+        ],
+        "pins": [
+            {
+                "name": "rey_default",
+                "image": "rey_default.webp",
+                "rarity": {
+                    "value": 0,
+                    "name": "Common",
+                    "color": "#94d6f4"
+                }
+            },
+            {
+                "name": "rey_happy",
+                "image": "rey_happy.webp",
+                "rarity": {
+                    "value": 0,
+                    "name": "Common",
+                    "color": "#94d6f4"
+                }
+            },
+            {
+                "name": "rey_sad",
+                "image": "rey_sad.webp",
+                "rarity": {
+                    "value": 0,
+                    "name": "Common",
+                    "color": "#94d6f4"
+                }
+            },
+            {
+                "name": "rey_angry",
+                "image": "rey_angry.webp",
+                "rarity": {
+                    "value": 0,
+                    "name": "Common",
+                    "color": "#94d6f4"
+                }
+            },
+            {
+                "name": "rey_gg",
+                "image": "rey_gg.webp",
+                "rarity": {
+                    "value": 1,
+                    "name": "Rare",
+                    "color": "#2edd1b"
+                }
+            },
+            {
+                "name": "rey_clap",
+                "image": "rey_clap.webp",
+                "rarity": {
+                    "value": 1,
+                    "name": "Rare",
+                    "color": "#2edd1b"
+                }
+            },
+            {
+                "name": "rey_thanks",
+                "image": "rey_thanks.webp",
+                "rarity": {
+                    "value": 2,
+                    "name": "Epic",
+                    "color": "#b116ec"
+                }
+            },
+            {
+                "name": "rey_sweat",
+                "image": "rey_sweat.webp",
+                "rarity": {
+                    "value": 2,
+                    "name": "Epic",
+                    "color": "#b116ec"
+                }
+            },
+            {
+                "name": "rey_special",
+                "image": "rey_special.webp",
+                "rarity": {
+                    "value": 2,
+                    "name": "Epic",
+                    "color": "#b116ec"
+                }
+            },
+            {
+                "name": "rey_facepalm",
+                "image": "rey_facepalm.webp",
+                "rarity": {
+                    "value": 3,
+                    "name": "Legendary",
+                    "color": "#fdf11e"
+                }
+            },
+            {
+                "name": "rey_overcharge",
+                "image": "rey_overcharge.webp",
+                "rarity": {
+                    "value": 3,
+                    "name": "Legendary",
+                    "color": "#fdf11e"
+                }
+            }
+        ]
+    },
+    {
+        "name": "ruby",
+        "displayName": "Ruby",
+        "rarity": {
+            "value": 4,
+            "name": "Mythic",
+            "color": "#fe0521"
+        },
+        "image": "portrait_ruby.webp",
+        "defaultSkin": "carddealerdefault",
+        "title": "The house always wins",
+        "masteryIcon": "mastery_icon_ruby.webp",
+        "description": "Ruby is Queen of Toyland, presiding over how every game is played and every rule is honored. She is well respected by other Brawlers, and her husband Rey, the king, is utterly smitten with her.",
+        "prestigeTitle": "Poker face",
+        "skins": [
+            {
+                "name": "carddealerdefault",
+                "displayName": "Ruby",
+                "cost": 0,
+                "currency": "",
+                "costBling": -1,
+                "rarity": {
+                    "value": 0,
+                    "name": "",
+                    "icon": ""
+                },
+                "requires": "",
+                "features": [],
+                "groups": [
+                    {
+                        "name": "",
+                        "image": "bg_default.webp",
+                        "icon": "icon_default.webp"
+                    }
+                ],
+                "limited": false,
+                "unlock": "",
+                "foundIn": [],
+                "release": {
+                    "month": 12,
+                    "year": 2026
+                },
+                "image": "carddealerdefault.webp",
+                "model": {
+                    "geometry": "",
+                    "winAnimation": "",
+                    "loseAnimation": ""
+                },
+                "rating": 0
+            }
+        ],
+        "pins": [
+            {
+                "name": "ruby_default",
+                "image": "ruby_default.webp",
+                "rarity": {
+                    "value": 0,
+                    "name": "Common",
+                    "color": "#94d6f4"
+                }
+            },
+            {
+                "name": "ruby_happy",
+                "image": "ruby_happy.webp",
+                "rarity": {
+                    "value": 0,
+                    "name": "Common",
+                    "color": "#94d6f4"
+                }
+            },
+            {
+                "name": "ruby_sad",
+                "image": "ruby_sad.webp",
+                "rarity": {
+                    "value": 0,
+                    "name": "Common",
+                    "color": "#94d6f4"
+                }
+            },
+            {
+                "name": "ruby_angry",
+                "image": "ruby_angry.webp",
+                "rarity": {
+                    "value": 0,
+                    "name": "Common",
+                    "color": "#94d6f4"
+                }
+            },
+            {
+                "name": "ruby_gg",
+                "image": "ruby_gg.webp",
+                "rarity": {
+                    "value": 1,
+                    "name": "Rare",
+                    "color": "#2edd1b"
+                }
+            },
+            {
+                "name": "ruby_clap",
+                "image": "ruby_clap.webp",
+                "rarity": {
+                    "value": 1,
+                    "name": "Rare",
+                    "color": "#2edd1b"
+                }
+            },
+            {
+                "name": "ruby_thanks",
+                "image": "ruby_thanks.webp",
+                "rarity": {
+                    "value": 2,
+                    "name": "Epic",
+                    "color": "#b116ec"
+                }
+            },
+            {
+                "name": "ruby_sweat",
+                "image": "ruby_sweat.webp",
+                "rarity": {
+                    "value": 2,
+                    "name": "Epic",
+                    "color": "#b116ec"
+                }
+            },
+            {
+                "name": "ruby_special",
+                "image": "ruby_special.webp",
+                "rarity": {
+                    "value": 2,
+                    "name": "Epic",
+                    "color": "#b116ec"
+                }
+            },
+            {
+                "name": "ruby_facepalm",
+                "image": "ruby_facepalm.webp",
+                "rarity": {
+                    "value": 3,
+                    "name": "Legendary",
+                    "color": "#fdf11e"
+                }
+            },
+            {
+                "name": "ruby_overcharge",
+                "image": "ruby_overcharge.webp",
                 "rarity": {
                     "value": 3,
                     "name": "Legendary",
@@ -62951,7 +64783,8 @@
                 "limited": false,
                 "unlock": "",
                 "foundIn": [
-                    "Starr Nova Boxes"
+                    "Starr Nova Boxes",
+                    "Rey and Ruby Boxes"
                 ],
                 "release": {
                     "month": 1,
@@ -63553,7 +65386,9 @@
                 ],
                 "limited": false,
                 "unlock": "",
-                "foundIn": [],
+                "foundIn": [
+                    "Thunder Frogs Boxes"
+                ],
                 "release": {
                     "month": 6,
                     "year": 2018
@@ -65369,7 +67204,9 @@
                 ],
                 "limited": true,
                 "unlock": "Reward from free track of World Finals 2025 Pro Pass",
-                "foundIn": [],
+                "foundIn": [
+                    "Ranked Starr Drops"
+                ],
                 "release": {
                     "month": 11,
                     "year": 2025
@@ -65409,7 +67246,9 @@
                 ],
                 "limited": true,
                 "unlock": "Reward from free track of World Finals 2025 Pro Pass",
-                "foundIn": [],
+                "foundIn": [
+                    "Ranked Starr Drops"
+                ],
                 "release": {
                     "month": 11,
                     "year": 2025
@@ -65451,7 +67290,9 @@
                 ],
                 "limited": true,
                 "unlock": "Reward from paid track of World Finals 2025 Pro Pass",
-                "foundIn": [],
+                "foundIn": [
+                    "Ranked Starr Drops"
+                ],
                 "release": {
                     "month": 11,
                     "year": 2025
@@ -65493,7 +67334,9 @@
                 ],
                 "limited": true,
                 "unlock": "Reward from paid track of World Finals 2025 Pro Pass",
-                "foundIn": [],
+                "foundIn": [
+                    "Ranked Starr Drops"
+                ],
                 "release": {
                     "month": 11,
                     "year": 2025
@@ -65535,12 +67378,54 @@
                 ],
                 "limited": true,
                 "unlock": "Reward from paid track of World Finals 2025 Pro Pass",
-                "foundIn": [],
+                "foundIn": [
+                    "Ranked Starr Drops"
+                ],
                 "release": {
                     "month": 11,
                     "year": 2025
                 },
                 "image": "ninjapropassprogressionskinlevel11.webp",
+                "model": {
+                    "geometry": "",
+                    "winAnimation": "",
+                    "loseAnimation": ""
+                },
+                "rating": 0
+            },
+            {
+                "name": "ninjachampionshipchroma",
+                "displayName": "Hmble Leon",
+                "cost": 149,
+                "currency": "Gems",
+                "costBling": -1,
+                "rarity": {
+                    "value": 3,
+                    "name": "Epic",
+                    "icon": "skin_rarity_3.webp"
+                },
+                "requires": "",
+                "features": [
+                    "Brawler model",
+                    "Texture",
+                    "Animations",
+                    "Effects"
+                ],
+                "groups": [
+                    {
+                        "name": "BSC 2024",
+                        "image": "bg_wf.webp",
+                        "icon": "icon_wf.webp"
+                    }
+                ],
+                "limited": true,
+                "unlock": "",
+                "foundIn": [],
+                "release": {
+                    "month": 11,
+                    "year": 2026
+                },
+                "image": "ninjachampionshipchroma.webp",
                 "model": {
                     "geometry": "",
                     "winAnimation": "",
@@ -65895,6 +67780,15 @@
             {
                 "name": "leon_rankedlevel11",
                 "image": "leon_rankedlevel11.webp",
+                "rarity": {
+                    "value": 3,
+                    "name": "Legendary",
+                    "color": "#fdf11e"
+                }
+            },
+            {
+                "name": "leon_worldfinals_02",
+                "image": "leon_worldfinals_02.webp",
                 "rarity": {
                     "value": 3,
                     "name": "Legendary",
@@ -70712,7 +72606,8 @@
                 "limited": false,
                 "unlock": "",
                 "foundIn": [
-                    "Damian Boxes"
+                    "Damian Boxes",
+                    "Thunder Frogs Boxes"
                 ],
                 "release": {
                     "month": 10,
@@ -70754,7 +72649,8 @@
                 "unlock": "",
                 "foundIn": [
                     "Presents",
-                    "Nova Drops"
+                    "Nova Drops",
+                    "Rey and Ruby Boxes"
                 ],
                 "release": {
                     "month": 12,
@@ -71461,6 +73357,141 @@
                     "loseAnimation": ""
                 },
                 "rating": 0
+            },
+            {
+                "name": "dragonriderxmas",
+                "displayName": "Nutcracker Draco",
+                "cost": 2,
+                "currency": "Keys",
+                "costBling": 5000,
+                "rarity": {
+                    "value": 3,
+                    "name": "Epic",
+                    "icon": "skin_rarity_3.webp"
+                },
+                "requires": "",
+                "features": [
+                    "Brawler model",
+                    "Texture",
+                    "Animations",
+                    "Effects"
+                ],
+                "groups": [
+                    {
+                        "name": "Brawlidays",
+                        "image": "bg_brawlidays.webp",
+                        "icon": "icon_brawlidays.webp"
+                    },
+                    {
+                        "name": "Brawl Pass",
+                        "image": "bg_default.webp",
+                        "icon": "icon_brawlpass.webp"
+                    }
+                ],
+                "limited": false,
+                "unlock": "",
+                "foundIn": [],
+                "release": {
+                    "month": 12,
+                    "year": 2026
+                },
+                "image": "dragonriderxmas.webp",
+                "model": {
+                    "geometry": "",
+                    "winAnimation": "",
+                    "loseAnimation": ""
+                },
+                "rating": 0
+            },
+            {
+                "name": "dragonriderxmaschroma1",
+                "displayName": "Royal Nutcracker Draco",
+                "cost": 2,
+                "currency": "Keys",
+                "costBling": 5000,
+                "rarity": {
+                    "value": 3,
+                    "name": "Epic",
+                    "icon": "skin_rarity_3.webp"
+                },
+                "requires": "",
+                "features": [
+                    "Brawler model",
+                    "Texture",
+                    "Animations",
+                    "Effects"
+                ],
+                "groups": [
+                    {
+                        "name": "Brawlidays",
+                        "image": "bg_brawlidays.webp",
+                        "icon": "icon_brawlidays.webp"
+                    },
+                    {
+                        "name": "Brawl Pass",
+                        "image": "bg_default.webp",
+                        "icon": "icon_brawlpass.webp"
+                    }
+                ],
+                "limited": false,
+                "unlock": "",
+                "foundIn": [],
+                "release": {
+                    "month": 12,
+                    "year": 2026
+                },
+                "image": "dragonriderxmaschroma1.webp",
+                "model": {
+                    "geometry": "",
+                    "winAnimation": "",
+                    "loseAnimation": ""
+                },
+                "rating": 0
+            },
+            {
+                "name": "dragonriderxmaschroma2",
+                "displayName": "Candy Nutcracker Draco",
+                "cost": 2,
+                "currency": "Keys",
+                "costBling": 5000,
+                "rarity": {
+                    "value": 3,
+                    "name": "Epic",
+                    "icon": "skin_rarity_3.webp"
+                },
+                "requires": "",
+                "features": [
+                    "Brawler model",
+                    "Texture",
+                    "Animations",
+                    "Effects"
+                ],
+                "groups": [
+                    {
+                        "name": "Brawlidays",
+                        "image": "bg_brawlidays.webp",
+                        "icon": "icon_brawlidays.webp"
+                    },
+                    {
+                        "name": "Brawl Pass",
+                        "image": "bg_default.webp",
+                        "icon": "icon_brawlpass.webp"
+                    }
+                ],
+                "limited": false,
+                "unlock": "",
+                "foundIn": [],
+                "release": {
+                    "month": 12,
+                    "year": 2026
+                },
+                "image": "dragonriderxmaschroma2.webp",
+                "model": {
+                    "geometry": "",
+                    "winAnimation": "",
+                    "loseAnimation": ""
+                },
+                "rating": 0
             }
         ],
         "pins": [
@@ -71647,6 +73678,15 @@
             {
                 "name": "draco_strangerthings",
                 "image": "draco_strangerthings.webp",
+                "rarity": {
+                    "value": 3,
+                    "name": "Legendary",
+                    "color": "#fdf11e"
+                }
+            },
+            {
+                "name": "draco_brawlidays",
+                "image": "draco_brawlidays.webp",
                 "rarity": {
                     "value": 3,
                     "name": "Legendary",
@@ -72653,6 +74693,49 @@
                     "loseAnimation": ""
                 },
                 "rating": 0
+            },
+            {
+                "name": "bulletstormmiamivice",
+                "displayName": "Undercover Pierce",
+                "cost": 299,
+                "currency": "Gems",
+                "costBling": -1,
+                "rarity": {
+                    "value": 5,
+                    "name": "Legendary",
+                    "icon": "skin_rarity_5.webp"
+                },
+                "requires": "",
+                "features": [
+                    "Brawler model",
+                    "Texture",
+                    "Animations",
+                    "Effects",
+                    "Takedown",
+                    "Voice",
+                    "Respawn effect"
+                ],
+                "groups": [
+                    {
+                        "name": "Brawl Vice",
+                        "image": "bg_miami.webp",
+                        "icon": "icon_miami.webp"
+                    }
+                ],
+                "limited": false,
+                "unlock": "",
+                "foundIn": [],
+                "release": {
+                    "month": 11,
+                    "year": 2026
+                },
+                "image": "bulletstormmiamivice.webp",
+                "model": {
+                    "geometry": "",
+                    "winAnimation": "",
+                    "loseAnimation": ""
+                },
+                "rating": 0
             }
         ],
         "pins": [
@@ -72790,6 +74873,15 @@
                     "name": "Legendary",
                     "color": "#fdf11e"
                 }
+            },
+            {
+                "name": "pierce_miami",
+                "image": "pierce_miami.webp",
+                "rarity": {
+                    "value": 3,
+                    "name": "Legendary",
+                    "color": "#fdf11e"
+                }
             }
         ]
     },
@@ -72884,7 +74976,7 @@
             {
                 "name": "katanakidtruesilver",
                 "displayName": "True Silver Nori",
-                "cost": 25000,
+                "cost": 10000,
                 "currency": "Coins",
                 "costBling": -1,
                 "rarity": {
@@ -73061,6 +75153,168 @@
             {
                 "name": "nori_overcharge",
                 "image": "nori_overcharge.webp",
+                "rarity": {
+                    "value": 3,
+                    "name": "Legendary",
+                    "color": "#fdf11e"
+                }
+            }
+        ]
+    },
+    {
+        "name": "frogs",
+        "displayName": "Thunder Frogs",
+        "rarity": {
+            "value": 5,
+            "name": "Legendary",
+            "color": "#fdf11e"
+        },
+        "image": "portrait_frogs.webp",
+        "defaultSkin": "frogwizarddefault",
+        "title": "Triple Threat",
+        "masteryIcon": "mastery_icon_frogs.webp",
+        "description": "Zap, Zee and Volt are the Thunder Frogs! Gifted a magical hat by Ziggy, they can now safely perform their electrifying routine. While all frogs are natural conductors, Thunder Frogs' onstage tricks REALLY shock the audience.",
+        "prestigeTitle": "Toadally Awesome",
+        "skins": [
+            {
+                "name": "frogwizarddefault",
+                "displayName": "Thunder Frogs",
+                "cost": 0,
+                "currency": "",
+                "costBling": -1,
+                "rarity": {
+                    "value": 0,
+                    "name": "",
+                    "icon": ""
+                },
+                "requires": "",
+                "features": [],
+                "groups": [
+                    {
+                        "name": "",
+                        "image": "bg_default.webp",
+                        "icon": "icon_default.webp"
+                    }
+                ],
+                "limited": false,
+                "unlock": "",
+                "foundIn": [],
+                "release": {
+                    "month": 11,
+                    "year": 2026
+                },
+                "image": "frogwizarddefault.webp",
+                "model": {
+                    "geometry": "",
+                    "winAnimation": "",
+                    "loseAnimation": ""
+                },
+                "rating": 0
+            }
+        ],
+        "pins": [
+            {
+                "name": "frogs_default",
+                "image": "frogs_default.webp",
+                "rarity": {
+                    "value": 0,
+                    "name": "Common",
+                    "color": "#94d6f4"
+                }
+            },
+            {
+                "name": "frogs_happy",
+                "image": "frogs_happy.webp",
+                "rarity": {
+                    "value": 0,
+                    "name": "Common",
+                    "color": "#94d6f4"
+                }
+            },
+            {
+                "name": "frogs_sad",
+                "image": "frogs_sad.webp",
+                "rarity": {
+                    "value": 0,
+                    "name": "Common",
+                    "color": "#94d6f4"
+                }
+            },
+            {
+                "name": "frogs_angry",
+                "image": "frogs_angry.webp",
+                "rarity": {
+                    "value": 0,
+                    "name": "Common",
+                    "color": "#94d6f4"
+                }
+            },
+            {
+                "name": "frogs_gg",
+                "image": "frogs_gg.webp",
+                "rarity": {
+                    "value": 1,
+                    "name": "Rare",
+                    "color": "#2edd1b"
+                }
+            },
+            {
+                "name": "frogs_clap",
+                "image": "frogs_clap.webp",
+                "rarity": {
+                    "value": 1,
+                    "name": "Rare",
+                    "color": "#2edd1b"
+                }
+            },
+            {
+                "name": "frogs_thanks",
+                "image": "frogs_thanks.webp",
+                "rarity": {
+                    "value": 2,
+                    "name": "Epic",
+                    "color": "#b116ec"
+                }
+            },
+            {
+                "name": "frogs_sweat",
+                "image": "frogs_sweat.webp",
+                "rarity": {
+                    "value": 2,
+                    "name": "Epic",
+                    "color": "#b116ec"
+                }
+            },
+            {
+                "name": "frogs_special",
+                "image": "frogs_special.webp",
+                "rarity": {
+                    "value": 2,
+                    "name": "Epic",
+                    "color": "#b116ec"
+                }
+            },
+            {
+                "name": "frogs_facepalm",
+                "image": "frogs_facepalm.webp",
+                "rarity": {
+                    "value": 3,
+                    "name": "Legendary",
+                    "color": "#fdf11e"
+                }
+            },
+            {
+                "name": "frogs_box",
+                "image": "frogs_box.webp",
+                "rarity": {
+                    "value": 3,
+                    "name": "Legendary",
+                    "color": "#fdf11e"
+                }
+            },
+            {
+                "name": "frogs_overcharge",
+                "image": "frogs_overcharge.webp",
                 "rarity": {
                     "value": 3,
                     "name": "Legendary",

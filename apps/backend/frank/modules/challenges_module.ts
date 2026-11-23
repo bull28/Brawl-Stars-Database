@@ -233,8 +233,8 @@ export function getGameMod(challengeid: string, key: string, resources: UserReso
     gameMod.playerUpgradeTiers = playerUpgradeTiers;
 
     if (prefs !== undefined){
-        if (prefs.antialias === true && options !== undefined){
-            options.antialias = true;
+        if (prefs.antialias !== undefined && options !== undefined){
+            options.antialias = prefs.antialias;
         }
 
         if (prefs.playerSkins !== undefined){

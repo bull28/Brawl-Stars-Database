@@ -84,7 +84,7 @@ const upgradeTiers = [
     },
     {
         base: 300.0, scaling: 0, gears: 2, starPowers: 3, hcDuration: 12, startLevel: 100, maxUpgrades: 0,
-        name: "Pro", color: "#fff3c0", image: "tier_pro", tierUpCost: 0, masteryReq: 40, trophiesReq: 250,
+        name: "Pro", color: "#ffffb3", image: "tier_pro", tierUpCost: 0, masteryReq: 40, trophiesReq: 250,
         upgradeCosts: [0]
     }
 ];

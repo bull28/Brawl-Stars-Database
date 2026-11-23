@@ -548,5 +548,10 @@
         "name": "Windstock",
         "image": "bg_windstock",
         "icon": "icon_windstock"
+    },
+    "miami": {
+        "name": "Brawl Vice",
+        "image": "bg_miami",
+        "icon": "icon_miami"
     }
 }

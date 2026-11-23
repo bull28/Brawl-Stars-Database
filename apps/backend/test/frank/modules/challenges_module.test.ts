@@ -201,7 +201,7 @@ describe("Challenges module", function(){
             expect(challenge1.playerUpgradeTiers[hiddenBrawlers[x]]).to.equal(maxTier);
         }
 
-        expect(challenge1.playerSkins).to.equal(prefs.playerSkins);
+        expect(challenge1.playerSkins).to.eql(prefs.playerSkins);
     });
 
     it("Get the correct mastery and coins multipliers from a challenge", function(){

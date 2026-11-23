@@ -37,7 +37,7 @@
                         "gameMode": "showdown",
                         "powerLeagueMap": false,
                         "image": "rockwall-brawl.webp",
-                        "bannerImage": "canyonshowdown.webp"
+                        "bannerImage": "snowtel.webp"
                     },
                     {
                         "name": "cavern-churn",
@@ -53,7 +53,7 @@
                         "gameMode": "showdown",
                         "powerLeagueMap": false,
                         "image": "rice-field.webp",
-                        "bannerImage": "loveswamp.webp"
+                        "bannerImage": "katanakingdom.webp"
                     },
                     {
                         "name": "kroket",
@@ -61,7 +61,7 @@
                         "gameMode": "showdown",
                         "powerLeagueMap": false,
                         "image": "kroket.webp",
-                        "bannerImage": "arcade.webp"
+                        "bannerImage": "puzzleworld.webp"
                     },
                     {
                         "name": "acid-lakes",
@@ -85,7 +85,7 @@
                         "gameMode": "showdown",
                         "powerLeagueMap": false,
                         "image": "crystal-eye-castle.webp",
-                        "bannerImage": "loveswamp.webp"
+                        "bannerImage": "katanakingdom.webp"
                     },
                     {
                         "name": "starfruit-supernova",
@@ -93,7 +93,7 @@
                         "gameMode": "showdown",
                         "powerLeagueMap": false,
                         "image": "starfruit-supernova.webp",
-                        "bannerImage": "loveswamp.webp"
+                        "bannerImage": "puzzleworld.webp"
                     },
                     {
                         "name": "truth",
@@ -109,7 +109,7 @@
                         "gameMode": "showdown",
                         "powerLeagueMap": false,
                         "image": "feast-or-famine.webp",
-                        "bannerImage": "arcade.webp"
+                        "bannerImage": "puzzleworld.webp"
                     },
                     {
                         "name": "flying-fantasies",
@@ -125,7 +125,7 @@
                         "gameMode": "showdown",
                         "powerLeagueMap": false,
                         "image": "lilypond-grove.webp",
-                        "bannerImage": "loveswamp.webp"
+                        "bannerImage": "katanakingdom.webp"
                     }
                 ]
             }
@@ -164,12 +164,12 @@
                         "bannerImage": "bbarena.webp"
                     },
                     {
-                        "name": "super-beach",
-                        "displayName": "Super Beach",
+                        "name": "front-tackle",
+                        "displayName": "Front Tackle",
                         "gameMode": "brawlball",
                         "powerLeagueMap": false,
-                        "image": "super-beach.webp",
-                        "bannerImage": "grassfield.webp"
+                        "image": "front-tackle.webp",
+                        "bannerImage": "stuntshow.webp"
                     },
                     {
                         "name": "pump-it-up",
@@ -177,7 +177,7 @@
                         "gameMode": "brawlball",
                         "powerLeagueMap": false,
                         "image": "pump-it-up.webp",
-                        "bannerImage": "bbarena.webp"
+                        "bannerImage": "stuntshow.webp"
                     },
                     {
                         "name": "triple-dribble",
@@ -209,15 +209,15 @@
                         "gameMode": "brawlball",
                         "powerLeagueMap": false,
                         "image": "spiraling-out.webp",
-                        "bannerImage": "bbarena.webp"
+                        "bannerImage": "stuntshow.webp"
                     },
                     {
-                        "name": "beach-ball",
-                        "displayName": "Beach Ball",
+                        "name": "human-nature",
+                        "displayName": "Human Nature",
                         "gameMode": "brawlball",
                         "powerLeagueMap": false,
-                        "image": "beach-ball.webp",
-                        "bannerImage": "grassfield.webp"
+                        "image": "human-nature.webp",
+                        "bannerImage": "bbarena.webp"
                     },
                     {
                         "name": "pinball-dreams",
@@ -225,7 +225,7 @@
                         "gameMode": "brawlball",
                         "powerLeagueMap": true,
                         "image": "pinball-dreams.webp",
-                        "bannerImage": "bbarena.webp"
+                        "bannerImage": "stuntshow.webp"
                     },
                     {
                         "name": "pinhole-punt",
@@ -241,7 +241,7 @@
                         "gameMode": "brawlball",
                         "powerLeagueMap": false,
                         "image": "bustling-business.webp",
-                        "bannerImage": "bbarena.webp"
+                        "bannerImage": "stuntshow.webp"
                     },
                     {
                         "name": "in-demand",
@@ -252,11 +252,11 @@
                         "bannerImage": "bbarena.webp"
                     },
                     {
-                        "name": "grass-knot",
-                        "displayName": "Grass Knot",
+                        "name": "passing-through",
+                        "displayName": "Passing Through",
                         "gameMode": "brawlball",
                         "powerLeagueMap": false,
-                        "image": "grass-knot.webp",
+                        "image": "passing-through.webp",
                         "bannerImage": "bbarena.webp"
                     }
                 ]
@@ -280,20 +280,20 @@
                 },
                 "maps": [
                     {
-                        "name": "picturesque",
-                        "displayName": "Picturesque",
+                        "name": "dont-leaf-me",
+                        "displayName": "Don't Leaf Me",
                         "gameMode": "gemgrab",
                         "powerLeagueMap": false,
-                        "image": "picturesque.webp",
-                        "bannerImage": "hub.webp"
+                        "image": "dont-leaf-me.webp",
+                        "bannerImage": "starrforce.webp"
                     },
                     {
-                        "name": "open-space",
-                        "displayName": "Open Space",
+                        "name": "ravenous-rapids",
+                        "displayName": "Ravenous Rapids",
                         "gameMode": "gemgrab",
                         "powerLeagueMap": false,
-                        "image": "open-space.webp",
-                        "bannerImage": "scrapyard.webp"
+                        "image": "ravenous-rapids.webp",
+                        "bannerImage": "stuntshow.webp"
                     },
                     {
                         "name": "let-me-dance",
@@ -317,7 +317,7 @@
                         "gameMode": "gemgrab",
                         "powerLeagueMap": false,
                         "image": "whisper-vale.webp",
-                        "bannerImage": "bandstand.webp"
+                        "bannerImage": "candystand.webp"
                     },
                     {
                         "name": "on-a-roll",
@@ -325,7 +325,7 @@
                         "gameMode": "gemgrab",
                         "powerLeagueMap": false,
                         "image": "on-a-roll.webp",
-                        "bannerImage": "odditiesshop.webp"
+                        "bannerImage": "puzzleworld.webp"
                     },
                     {
                         "name": "local-restaurants",
@@ -333,7 +333,7 @@
                         "gameMode": "gemgrab",
                         "powerLeagueMap": false,
                         "image": "local-restaurants.webp",
-                        "bannerImage": "bandstand.webp"
+                        "bannerImage": "retropolis.webp"
                     },
                     {
                         "name": "double-swoosh",
@@ -365,7 +365,7 @@
                         "gameMode": "gemgrab",
                         "powerLeagueMap": true,
                         "image": "gem-fort.webp",
-                        "bannerImage": "hub.webp"
+                        "bannerImage": "puzzleworld.webp"
                     },
                     {
                         "name": "hard-rock-mine",
@@ -376,12 +376,12 @@
                         "bannerImage": "mine.webp"
                     },
                     {
-                        "name": "lilygear-lake",
-                        "displayName": "Lilygear Lake",
+                        "name": "emotional-detachment",
+                        "displayName": "Emotional Detachment",
                         "gameMode": "gemgrab",
                         "powerLeagueMap": false,
-                        "image": "lilygear-lake.webp",
-                        "bannerImage": "ghostmetro.webp"
+                        "image": "emotional-detachment.webp",
+                        "bannerImage": "puzzleworld.webp"
                     },
                     {
                         "name": "bottom-two",
@@ -389,7 +389,7 @@
                         "gameMode": "gemgrab",
                         "powerLeagueMap": false,
                         "image": "bottom-two.webp",
-                        "bannerImage": "hub.webp"
+                        "bannerImage": "puzzleworld.webp"
                     }
                 ]
             }
@@ -433,7 +433,7 @@
                         "gameMode": "knockout",
                         "powerLeagueMap": false,
                         "image": "please-remain-standing.webp",
-                        "bannerImage": "odditiesshop.webp"
+                        "bannerImage": "puzzleworld.webp"
                     },
                     {
                         "name": "double-decker",
@@ -452,20 +452,20 @@
                         "bannerImage": "mortuary.webp"
                     },
                     {
-                        "name": "konnakol",
-                        "displayName": "Konnakol",
+                        "name": "sound-waves",
+                        "displayName": "Sound Waves",
                         "gameMode": "knockout",
                         "powerLeagueMap": false,
-                        "image": "konnakol.webp",
-                        "bannerImage": "windstock.webp"
+                        "image": "sound-waves.webp",
+                        "bannerImage": "puzzleworld.webp"
                     },
                     {
-                        "name": "goldarm-gulch",
-                        "displayName": "Goldarm Gulch",
+                        "name": "dry-run",
+                        "displayName": "Dry Run",
                         "gameMode": "knockout",
                         "powerLeagueMap": false,
-                        "image": "goldarm-gulch.webp",
-                        "bannerImage": "canyon.webp"
+                        "image": "dry-run.webp",
+                        "bannerImage": "katanakingdom.webp"
                     },
                     {
                         "name": "belles-rock",
@@ -473,7 +473,7 @@
                         "gameMode": "knockout",
                         "powerLeagueMap": true,
                         "image": "belles-rock.webp",
-                        "bannerImage": "windstock.webp"
+                        "bannerImage": "puzzleworld.webp"
                     },
                     {
                         "name": "think-ahead",
@@ -481,7 +481,7 @@
                         "gameMode": "knockout",
                         "powerLeagueMap": false,
                         "image": "think-ahead.webp",
-                        "bannerImage": "ghostmetro.webp"
+                        "bannerImage": "retropolis.webp"
                     },
                     {
                         "name": "jungle-top",
@@ -489,7 +489,7 @@
                         "gameMode": "knockout",
                         "powerLeagueMap": false,
                         "image": "jungle-top.webp",
-                        "bannerImage": "ghostmetro.webp"
+                        "bannerImage": "retropolis.webp"
                     },
                     {
                         "name": "opening-move",
@@ -497,7 +497,7 @@
                         "gameMode": "knockout",
                         "powerLeagueMap": false,
                         "image": "opening-move.webp",
-                        "bannerImage": "ghostmetro.webp"
+                        "bannerImage": "starrforce.webp"
                     },
                     {
                         "name": "out-in-the-open",
@@ -508,12 +508,12 @@
                         "bannerImage": "scrapyard.webp"
                     },
                     {
-                        "name": "call-of-the-water",
-                        "displayName": "Call of the Water",
+                        "name": "pincer-movement",
+                        "displayName": "Pincer Movement",
                         "gameMode": "knockout",
                         "powerLeagueMap": false,
-                        "image": "call-of-the-water.webp",
-                        "bannerImage": "bandstand.webp"
+                        "image": "pincer-movement.webp",
+                        "bannerImage": "starrforce.webp"
                     },
                     {
                         "name": "stroke-of-luck",
@@ -521,7 +521,7 @@
                         "gameMode": "knockout",
                         "powerLeagueMap": false,
                         "image": "stroke-of-luck.webp",
-                        "bannerImage": "ghostmetro.webp"
+                        "bannerImage": "katanakingdom.webp"
                     }
                 ]
             }
@@ -544,12 +544,28 @@
                 },
                 "maps": [
                     {
-                        "name": "golden-bay",
-                        "displayName": "Golden Bay",
+                        "name": "sectioned",
+                        "displayName": "Sectioned",
                         "gameMode": "hotzone",
                         "powerLeagueMap": false,
-                        "image": "golden-bay.webp",
-                        "bannerImage": "windstock.webp"
+                        "image": "sectioned.webp",
+                        "bannerImage": "stuntshow.webp"
+                    },
+                    {
+                        "name": "sunken-harbor",
+                        "displayName": "Sunken Harbor",
+                        "gameMode": "hotzone",
+                        "powerLeagueMap": false,
+                        "image": "sunken-harbor.webp",
+                        "bannerImage": "snowtel.webp"
+                    },
+                    {
+                        "name": "framework",
+                        "displayName": "Framework",
+                        "gameMode": "hotzone",
+                        "powerLeagueMap": false,
+                        "image": "framework.webp",
+                        "bannerImage": "starrforce.webp"
                     },
                     {
                         "name": "tread-carefully",
@@ -573,23 +589,7 @@
                         "gameMode": "hotzone",
                         "powerLeagueMap": false,
                         "image": "reach-for-the-stars.webp",
-                        "bannerImage": "windstock.webp"
-                    },
-                    {
-                        "name": "under-pressure",
-                        "displayName": "Under Pressure",
-                        "gameMode": "hotzone",
-                        "powerLeagueMap": false,
-                        "image": "under-pressure.webp",
-                        "bannerImage": "ghostmetro.webp"
-                    },
-                    {
-                        "name": "parallel-plays",
-                        "displayName": "Parallel Plays",
-                        "gameMode": "hotzone",
-                        "powerLeagueMap": true,
-                        "image": "parallel-plays.webp",
-                        "bannerImage": "arcade.webp"
+                        "bannerImage": "puzzleworld.webp"
                     }
                 ]
             },
@@ -604,12 +604,28 @@
                 },
                 "maps": [
                     {
-                        "name": "hot-tubs",
-                        "displayName": "Hot Tubs",
+                        "name": "on-the-lookout",
+                        "displayName": "On the Lookout",
                         "gameMode": "heist",
                         "powerLeagueMap": false,
-                        "image": "hot-tubs.webp",
-                        "bannerImage": "ghostmetro.webp"
+                        "image": "on-the-lookout.webp",
+                        "bannerImage": "puzzleworld.webp"
+                    },
+                    {
+                        "name": "printstream",
+                        "displayName": "Printstream",
+                        "gameMode": "heist",
+                        "powerLeagueMap": false,
+                        "image": "printstream.webp",
+                        "bannerImage": "starrforce.webp"
+                    },
+                    {
+                        "name": "fires-across",
+                        "displayName": "Fires Across",
+                        "gameMode": "heist",
+                        "powerLeagueMap": false,
+                        "image": "fires-across.webp",
+                        "bannerImage": "snowtel.webp"
                     },
                     {
                         "name": "jedna",
@@ -633,23 +649,7 @@
                         "gameMode": "heist",
                         "powerLeagueMap": false,
                         "image": "quintillion.webp",
-                        "bannerImage": "windstock.webp"
-                    },
-                    {
-                        "name": "kaboom-canyon",
-                        "displayName": "Kaboom Canyon",
-                        "gameMode": "heist",
-                        "powerLeagueMap": true,
-                        "image": "kaboom-canyon.webp",
-                        "bannerImage": "canyon.webp"
-                    },
-                    {
-                        "name": "photic-doom",
-                        "displayName": "Photic Doom",
-                        "gameMode": "heist",
-                        "powerLeagueMap": false,
-                        "image": "photic-doom.webp",
-                        "bannerImage": "odditiesshop.webp"
+                        "bannerImage": "candystand.webp"
                     }
                 ]
             }
@@ -672,12 +672,12 @@
                 },
                 "maps": [
                     {
-                        "name": "choral-chambers",
-                        "displayName": "Choral Chambers",
+                        "name": "eye-of-the-beholder",
+                        "displayName": "Eye of the Beholder",
                         "gameMode": "bounty",
                         "powerLeagueMap": false,
-                        "image": "choral-chambers.webp",
-                        "bannerImage": "brawlywood.webp"
+                        "image": "eye-of-the-beholder.webp",
+                        "bannerImage": "snowtel.webp"
                     },
                     {
                         "name": "shooting-star",
@@ -688,12 +688,12 @@
                         "bannerImage": "arcade.webp"
                     },
                     {
-                        "name": "tasty-berry",
-                        "displayName": "Tasty Berry",
+                        "name": "sudden-movements",
+                        "displayName": "Sudden Movements",
                         "gameMode": "bounty",
                         "powerLeagueMap": false,
-                        "image": "tasty-berry.webp",
-                        "bannerImage": "ghostmetro.webp"
+                        "image": "sudden-movements.webp",
+                        "bannerImage": "katanakingdom.webp"
                     },
                     {
                         "name": "supercut",
@@ -701,15 +701,15 @@
                         "gameMode": "bounty",
                         "powerLeagueMap": false,
                         "image": "supercut.webp",
-                        "bannerImage": "ghostmetro.webp"
+                        "bannerImage": "katanakingdom.webp"
                     },
                     {
-                        "name": "hideout",
-                        "displayName": "Hideout",
+                        "name": "endothermic-shift",
+                        "displayName": "Endothermic Shift",
                         "gameMode": "bounty",
-                        "powerLeagueMap": true,
-                        "image": "hideout.webp",
-                        "bannerImage": "loveswamp.webp"
+                        "powerLeagueMap": false,
+                        "image": "endothermic-shift.webp",
+                        "bannerImage": "starrforce.webp"
                     },
                     {
                         "name": "alchemy",
@@ -717,7 +717,7 @@
                         "gameMode": "bounty",
                         "powerLeagueMap": false,
                         "image": "alchemy.webp",
-                        "bannerImage": "ghostmetro.webp"
+                        "bannerImage": "retropolis.webp"
                     },
                     {
                         "name": "layer-cake",
@@ -725,7 +725,7 @@
                         "gameMode": "bounty",
                         "powerLeagueMap": true,
                         "image": "layer-cake.webp",
-                        "bannerImage": "hub.webp"
+                        "bannerImage": "candystand.webp"
                     }
                 ]
             },
@@ -745,7 +745,7 @@
                         "gameMode": "duels",
                         "powerLeagueMap": false,
                         "image": "search-and-destroy.webp",
-                        "bannerImage": "ghostmetro.webp"
+                        "bannerImage": "retropolis.webp"
                     },
                     {
                         "name": "no-surrender",
@@ -761,7 +761,7 @@
                         "gameMode": "duels",
                         "powerLeagueMap": false,
                         "image": "the-great-mighty-lou.webp",
-                        "bannerImage": "windstock.webp"
+                        "bannerImage": "puzzleworld.webp"
                     },
                     {
                         "name": "stone-skipping",
@@ -777,7 +777,7 @@
                         "gameMode": "duels",
                         "powerLeagueMap": false,
                         "image": "jumpscare-lair.webp",
-                        "bannerImage": "mortuaryshowdown.webp"
+                        "bannerImage": "mortuary.webp"
                     },
                     {
                         "name": "warriors-way",
@@ -785,7 +785,7 @@
                         "gameMode": "duels",
                         "powerLeagueMap": false,
                         "image": "warriors-way.webp",
-                        "bannerImage": "ghostmetro.webp"
+                        "bannerImage": "retropolis.webp"
                     },
                     {
                         "name": "false-sense-of-security",
@@ -815,22 +815,6 @@
                     "textColor": "#9ab1fd"
                 },
                 "maps": [
-                    {
-                        "name": "slippery-showdown",
-                        "displayName": "Slippery Showdown",
-                        "gameMode": "brawlhockey",
-                        "powerLeagueMap": false,
-                        "image": "slippery-showdown.webp",
-                        "bannerImage": "airhockey.webp"
-                    },
-                    {
-                        "name": "arabesque",
-                        "displayName": "Arabesque",
-                        "gameMode": "brawlhockey",
-                        "powerLeagueMap": false,
-                        "image": "arabesque.webp",
-                        "bannerImage": "airhockey.webp"
-                    },
                     {
                         "name": "nullscapes",
                         "displayName": "Nullscapes",
@@ -862,6 +846,22 @@
                         "powerLeagueMap": false,
                         "image": "net-presence.webp",
                         "bannerImage": "airhockey.webp"
+                    },
+                    {
+                        "name": "slippery-showdown",
+                        "displayName": "Slippery Showdown",
+                        "gameMode": "brawlhockey",
+                        "powerLeagueMap": false,
+                        "image": "slippery-showdown.webp",
+                        "bannerImage": "airhockey.webp"
+                    },
+                    {
+                        "name": "arabesque",
+                        "displayName": "Arabesque",
+                        "gameMode": "brawlhockey",
+                        "powerLeagueMap": false,
+                        "image": "arabesque.webp",
+                        "bannerImage": "airhockey.webp"
                     }
                 ]
             }
@@ -873,78 +873,6 @@
         "eventDuration": 24,
         "offset": 4,
         "gameModes": [
-            {
-                "name": "brawlball5v5",
-                "displayName": "Brawl Ball 5v5",
-                "rotationTime": 72,
-                "data": {
-                    "image": "brawlball5v5.webp",
-                    "backgroundColor": "#8ca0e0",
-                    "textColor": "#9ab1fd"
-                },
-                "maps": [
-                    {
-                        "name": "stockpile-stadium",
-                        "displayName": "Stockpile Stadium",
-                        "gameMode": "brawlball5v5",
-                        "powerLeagueMap": false,
-                        "image": "stockpile-stadium.webp",
-                        "bannerImage": "tropicalislandshowdown.webp"
-                    },
-                    {
-                        "name": "insane-streamer",
-                        "displayName": "Insane Streamer",
-                        "gameMode": "brawlball5v5",
-                        "powerLeagueMap": false,
-                        "image": "insane-streamer.webp",
-                        "bannerImage": "tropicalislandshowdown.webp"
-                    },
-                    {
-                        "name": "siberian-stand-off",
-                        "displayName": "Siberian Stand Off",
-                        "gameMode": "brawlball5v5",
-                        "powerLeagueMap": false,
-                        "image": "siberian-stand-off.webp",
-                        "bannerImage": "tropicalislandshowdown.webp"
-                    }
-                ]
-            },
-            {
-                "name": "wipeout5v5",
-                "displayName": "Wipeout 5v5",
-                "rotationTime": 72,
-                "data": {
-                    "image": "wipeout5v5.webp",
-                    "backgroundColor": "#fe1bb8",
-                    "textColor": "#24d6ff"
-                },
-                "maps": [
-                    {
-                        "name": "big-battle-basin",
-                        "displayName": "Big Battle Basin",
-                        "gameMode": "wipeout5v5",
-                        "powerLeagueMap": false,
-                        "image": "big-battle-basin.webp",
-                        "bannerImage": "loveswamp.webp"
-                    },
-                    {
-                        "name": "island-of-finality",
-                        "displayName": "Island of Finality",
-                        "gameMode": "wipeout5v5",
-                        "powerLeagueMap": false,
-                        "image": "island-of-finality.webp",
-                        "bannerImage": "mortuaryshowdown.webp"
-                    },
-                    {
-                        "name": "hee-hee",
-                        "displayName": "Hee Hee",
-                        "gameMode": "wipeout5v5",
-                        "powerLeagueMap": false,
-                        "image": "hee-hee.webp",
-                        "bannerImage": "windstock.webp"
-                    }
-                ]
-            },
             {
                 "name": "knockout5v5",
                 "displayName": "Knockout 5v5",
@@ -961,7 +889,7 @@
                         "gameMode": "knockout5v5",
                         "powerLeagueMap": false,
                         "image": "the-emptiness-machine.webp",
-                        "bannerImage": "windstock.webp"
+                        "bannerImage": "puzzleworld.webp"
                     },
                     {
                         "name": "crescendo",
@@ -969,7 +897,7 @@
                         "gameMode": "knockout5v5",
                         "powerLeagueMap": false,
                         "image": "crescendo.webp",
-                        "bannerImage": "windstock.webp"
+                        "bannerImage": "puzzleworld.webp"
                     },
                     {
                         "name": "brawlerverse",
@@ -978,6 +906,78 @@
                         "powerLeagueMap": false,
                         "image": "brawlerverse.webp",
                         "bannerImage": "mortuaryshowdown.webp"
+                    }
+                ]
+            },
+            {
+                "name": "brawlball5v5",
+                "displayName": "Brawl Ball 5v5",
+                "rotationTime": 72,
+                "data": {
+                    "image": "brawlball5v5.webp",
+                    "backgroundColor": "#8ca0e0",
+                    "textColor": "#9ab1fd"
+                },
+                "maps": [
+                    {
+                        "name": "insane-streamer",
+                        "displayName": "Insane Streamer",
+                        "gameMode": "brawlball5v5",
+                        "powerLeagueMap": false,
+                        "image": "insane-streamer.webp",
+                        "bannerImage": "iceislandshowdown.webp"
+                    },
+                    {
+                        "name": "siberian-stand-off",
+                        "displayName": "Siberian Stand Off",
+                        "gameMode": "brawlball5v5",
+                        "powerLeagueMap": false,
+                        "image": "siberian-stand-off.webp",
+                        "bannerImage": "iceislandshowdown.webp"
+                    },
+                    {
+                        "name": "stockpile-stadium",
+                        "displayName": "Stockpile Stadium",
+                        "gameMode": "brawlball5v5",
+                        "powerLeagueMap": false,
+                        "image": "stockpile-stadium.webp",
+                        "bannerImage": "tropicalislandshowdown.webp"
+                    }
+                ]
+            },
+            {
+                "name": "wipeout5v5",
+                "displayName": "Wipeout 5v5",
+                "rotationTime": 72,
+                "data": {
+                    "image": "wipeout5v5.webp",
+                    "backgroundColor": "#fe1bb8",
+                    "textColor": "#24d6ff"
+                },
+                "maps": [
+                    {
+                        "name": "island-of-finality",
+                        "displayName": "Island of Finality",
+                        "gameMode": "wipeout5v5",
+                        "powerLeagueMap": false,
+                        "image": "island-of-finality.webp",
+                        "bannerImage": "mortuaryshowdown.webp"
+                    },
+                    {
+                        "name": "hee-hee",
+                        "displayName": "Hee Hee",
+                        "gameMode": "wipeout5v5",
+                        "powerLeagueMap": false,
+                        "image": "hee-hee.webp",
+                        "bannerImage": "puzzleworld.webp"
+                    },
+                    {
+                        "name": "big-battle-basin",
+                        "displayName": "Big Battle Basin",
+                        "gameMode": "wipeout5v5",
+                        "powerLeagueMap": false,
+                        "image": "big-battle-basin.webp",
+                        "bannerImage": "katanakingdom.webp"
                     }
                 ]
             }
@@ -1005,7 +1005,7 @@
                         "gameMode": "wipeout",
                         "powerLeagueMap": false,
                         "image": "attrition.webp",
-                        "bannerImage": "ghostmetro.webp"
+                        "bannerImage": "starrforce.webp"
                     },
                     {
                         "name": "time-flies",
@@ -1021,7 +1021,7 @@
                         "gameMode": "wipeout",
                         "powerLeagueMap": false,
                         "image": "palette-hangout.webp",
-                        "bannerImage": "ghostmetro.webp"
+                        "bannerImage": "retropolis.webp"
                     },
                     {
                         "name": "walking-on-hot-sand",
@@ -1029,7 +1029,7 @@
                         "gameMode": "wipeout",
                         "powerLeagueMap": false,
                         "image": "walking-on-hot-sand.webp",
-                        "bannerImage": "bandstand.webp"
+                        "bannerImage": "candystand.webp"
                     }
                 ]
             },
@@ -1109,7 +1109,7 @@
                         "gameMode": "brawlarena",
                         "powerLeagueMap": false,
                         "image": "mirage-arena.webp",
-                        "bannerImage": "loveswamp.webp"
+                        "bannerImage": "puzzleworld.webp"
                     },
                     {
                         "name": "brawlers-rift",
@@ -1117,7 +1117,7 @@
                         "gameMode": "brawlarena",
                         "powerLeagueMap": false,
                         "image": "brawlers-rift.webp",
-                        "bannerImage": "windstock.webp"
+                        "bannerImage": "iceislandshowdown.webp"
                     },
                     {
                         "name": "crimson-divide",
@@ -1125,7 +1125,7 @@
                         "gameMode": "brawlarena",
                         "powerLeagueMap": false,
                         "image": "crimson-divide.webp",
-                        "bannerImage": "windstock.webp"
+                        "bannerImage": "iceislandshowdown.webp"
                     },
                     {
                         "name": "silver-highlands",
@@ -1208,7 +1208,7 @@
                         "gameMode": "heistranked",
                         "powerLeagueMap": true,
                         "image": "bridge-too-far.webp",
-                        "bannerImage": "ghostmetro.webp"
+                        "bannerImage": "puzzleworld.webp"
                     },
                     {
                         "name": "safe-zone",
@@ -1217,6 +1217,14 @@
                         "powerLeagueMap": true,
                         "image": "safe-zone.webp",
                         "bannerImage": "hub.webp"
+                    },
+                    {
+                        "name": "kaboom-canyon",
+                        "displayName": "Kaboom Canyon",
+                        "gameMode": "heistranked",
+                        "powerLeagueMap": true,
+                        "image": "kaboom-canyon.webp",
+                        "bannerImage": "canyon.webp"
                     }
                 ]
             },
@@ -1244,7 +1252,7 @@
                         "gameMode": "hotzoneranked",
                         "powerLeagueMap": true,
                         "image": "dueling-beetles.webp",
-                        "bannerImage": "ghostmetro.webp"
+                        "bannerImage": "retropolis.webp"
                     },
                     {
                         "name": "open-business",
@@ -1252,7 +1260,15 @@
                         "gameMode": "hotzoneranked",
                         "powerLeagueMap": true,
                         "image": "open-business.webp",
-                        "bannerImage": "scrapyard.webp"
+                        "bannerImage": "puzzleworld.webp"
+                    },
+                    {
+                        "name": "parallel-plays",
+                        "displayName": "Parallel Plays",
+                        "gameMode": "hotzoneranked",
+                        "powerLeagueMap": true,
+                        "image": "parallel-plays.webp",
+                        "bannerImage": "arcade.webp"
                     }
                 ]
             },
@@ -1273,6 +1289,14 @@
                         "powerLeagueMap": true,
                         "image": "new-horizons.webp",
                         "bannerImage": "mine.webp"
+                    },
+                    {
+                        "name": "goldarm-gulch",
+                        "displayName": "Goldarm Gulch",
+                        "gameMode": "knockoutranked",
+                        "powerLeagueMap": false,
+                        "image": "goldarm-gulch.webp",
+                        "bannerImage": "canyon.webp"
                     }
                 ]
             },
@@ -1292,7 +1316,15 @@
                         "gameMode": "bountyranked",
                         "powerLeagueMap": true,
                         "image": "dry-season.webp",
-                        "bannerImage": "bandstand.webp"
+                        "bannerImage": "candystand.webp"
+                    },
+                    {
+                        "name": "hideout",
+                        "displayName": "Hideout",
+                        "gameMode": "bountyranked",
+                        "powerLeagueMap": true,
+                        "image": "hideout.webp",
+                        "bannerImage": "loveswamp.webp"
                     }
                 ]
             }
