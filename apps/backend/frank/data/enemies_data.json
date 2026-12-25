@@ -624,8 +624,8 @@
         "attacks": [
             {
                 "displayName": "Default Attack",
-                "minDamage": 10,
-                "maxDamage": 10,
+                "minDamage": 8,
+                "maxDamage": 8,
                 "damageType": 2,
                 "range": 80,
                 "reload": 0.4,
@@ -635,8 +635,8 @@
             },
             {
                 "displayName": "Dash Attack",
-                "minDamage": 20,
-                "maxDamage": 20,
+                "minDamage": 10,
+                "maxDamage": 10,
                 "damageType": 1,
                 "range": 50,
                 "reload": 10,
@@ -721,8 +721,8 @@
     },
     "brock": {
         "displayName": "Brock",
-        "image": "brock/brock_steampunk.webp",
-        "fullImage": "brock/rocketgirlsteampunk.webp",
+        "image": "brock/brock_default.webp",
+        "fullImage": "brock/rocketgirldefault.webp",
         "enemyClass": "Marksman",
         "description": "Starts with a shield that reduces damage taken by 20%. Every few seconds, shoots a large rocket towards your location.",
         "strengthTier": "Time between attacks becomes more variable, projectiles move faster, and large rocket deals more damage.",
@@ -735,7 +735,7 @@
                 "minDamage": 1000,
                 "maxDamage": 1000,
                 "damageType": 0,
-                "range": 160,
+                "range": 120,
                 "reload": 2.307692307692308,
                 "knockback": 0,
                 "fireDamage": 0,
@@ -757,7 +757,7 @@
                         "minDamage": 400,
                         "maxDamage": 1200,
                         "damageType": 0,
-                        "range": 100,
+                        "range": 120,
                         "reload": 4.5,
                         "knockback": 0,
                         "fireDamage": 0,
@@ -1134,13 +1134,13 @@
             {
                 "displayName": "Default Attack",
                 "minDamage": 320,
-                "maxDamage": 320,
+                "maxDamage": 560,
                 "damageType": 0,
                 "range": 65,
                 "reload": 0.9,
                 "knockback": 0,
                 "fireDamage": 0,
-                "description": "Deals an additional 5% of your max health as damage if you are standing next to Melodie."
+                "description": "Deals 75% more damage if you are standing next to Melodie."
             }
         ],
         "enemies": [

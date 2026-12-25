@@ -83,9 +83,9 @@ describe("User Resources module", function(){
         it("At highest mastery level", function(){
             const mastery40 = getMasteryLevel(5.0e7);
             expect(mastery40.level).to.equal(40);
-            expect(mastery40.points).to.equal(0);
-            expect(mastery40.current.points).to.equal(0);
-            expect(mastery40.next.points).to.equal(1.0e7);
+            expect(mastery40.points).to.equal(5.0e7);
+            expect(mastery40.current.points).to.equal(5.0e7);
+            expect(mastery40.next.points).to.equal(6.0e7);
             expect(mastery40.current.image).to.equal(masteryPrestige);
             expect(mastery40.next.image).to.equal(masteryPrestige);
         });
@@ -93,9 +93,9 @@ describe("User Resources module", function(){
         it("Above highest mastery level", function(){
             const mastery40 = getMasteryLevel(2.88e8);
             expect(mastery40.level).to.equal(63);
-            expect(mastery40.points).to.equal(8.0e6);
-            expect(mastery40.current.points).to.equal(0);
-            expect(mastery40.next.points).to.equal(1.0e7);
+            expect(mastery40.points).to.equal(2.88e8);
+            expect(mastery40.current.points).to.equal(2.8e8);
+            expect(mastery40.next.points).to.equal(2.9e8);
             expect(mastery40.current.image).to.equal(masteryPrestige);
             expect(mastery40.next.image).to.equal(masteryPrestige);
         });

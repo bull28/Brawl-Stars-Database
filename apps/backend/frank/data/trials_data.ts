@@ -219,8 +219,8 @@ const characterTiers = [
     {startLevel: 30, maxUpgrades: 15, name: "Diamond", color: "#33ffff", image: "tier_diamond"},
     {startLevel: 45, maxUpgrades: 15, name: "Mythic", color: "#ff00ff", image: "tier_mythic"},
     {startLevel: 60, maxUpgrades: 20, name: "Legendary", color: "#f75363", image: "tier_legendary"},
-    {startLevel: 80, maxUpgrades: 20, name: "Masters", color: "#ffcc00", image: "tier_masters"},
-    {startLevel: 100, maxUpgrades: 0, name: "Pro", color: "#3afc9f", image: "tier_pro"}
+    {startLevel: 80, maxUpgrades: 20, name: "Masters", color: "#4bfb1c", image: "tier_masters"},
+    {startLevel: 100, maxUpgrades: 0, name: "Pro", color: "#ffffb3", image: "tier_pro"}
 ];
 
 const trialLevels = [

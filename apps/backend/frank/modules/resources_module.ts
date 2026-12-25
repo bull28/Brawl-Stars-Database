@@ -193,10 +193,13 @@ export function getMasteryLevel(points: number): MasteryData{
         x = masteryLevels.length - 1;
         const prestige = Math.max(0, points - masteryLevels[x]);
 
+        // result.level = x + Math.floor(prestige / prestigePoints);
+        // result.points = prestige % prestigePoints;
+        // result.current.points = 0;
+        // result.next.points = prestigePoints;
         result.level = x + Math.floor(prestige / prestigePoints);
-        result.points = prestige % prestigePoints;
-        result.current.points = 0;
-        result.next.points = prestigePoints;
+        result.current.points = masteryLevels[x] + prestigePoints * (result.level - x);
+        result.next.points = result.current.points + prestigePoints;
     }
 
     x = 0;

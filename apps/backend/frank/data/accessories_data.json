@@ -490,12 +490,12 @@
         "badges": 1, "masteryReq": 30
     },
     {
-        "name": "mastery7", "category": "", "displayName": "Citrine Medal", "cost": 6,
+        "name": "mastery7", "category": "", "displayName": "Emerald Medal", "cost": 6,
         "description": "Gain more coins from rewards.", "unlock": "Free in the Shop at Mastery Level 35.",
         "badges": 1, "masteryReq": 35
     },
     {
-        "name": "mastery8", "category": "", "displayName": "Emerald Medal", "cost": 7,
+        "name": "mastery8", "category": "", "displayName": "Citrine Medal", "cost": 7,
         "description": "Gain more coins from rewards.", "unlock": "Free in the Shop at Mastery Level 40.",
         "badges": 1, "masteryReq": 40
     }

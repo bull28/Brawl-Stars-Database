@@ -1560,7 +1560,7 @@
         "description": "All healing and damage buffs are increased when playing as Hank."
     },
     {
-        "displayName": "Citrine Medal",
+        "displayName": "Emerald Medal",
         "type": "accessory",
         "key": "mastery7",
         "index": 94,
@@ -1620,7 +1620,7 @@
         "description": "Gain more mastery points from rewards. Unlocks the option to open the Ultra Box."
     },
     {
-        "displayName": "Pro Medal",
+        "displayName": "Citrine Medal",
         "type": "accessory",
         "key": "mastery8",
         "index": 99,
